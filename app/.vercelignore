@@ -1,0 +1,12 @@
+legacy/
+.supabase/
+.env.local
+playwright-report/
+test-results/
+.env*
+!.env.example
+tests/
+coverage/
+*.tsbuildinfo
+supabase/.temp/
+supabase/.branches/

@@ -1,0 +1,2 @@
+create index provider_module_completions_connection_owner on public.provider_module_completions(connection_id, user_id);
+create index learning_xp_events_completion_owner on public.learning_xp_events(completion_id, user_id);

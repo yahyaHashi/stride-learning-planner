@@ -1,0 +1,23 @@
+{
+  "source": "website screens and briefs/01-sign-up.png",
+  "sourceCrop": {
+    "left": 80,
+    "top": 50,
+    "width": 188,
+    "height": 61
+  },
+  "vectorsHaveEmbeddedRaster": false,
+  "outlinedWordmark": true,
+  "renders": {
+    "stride-logo.png": {
+      "width": 1128,
+      "height": 366,
+      "hasAlpha": true
+    },
+    "stride-mark.png": {
+      "width": 288,
+      "height": 366,
+      "hasAlpha": true
+    }
+  }
+}

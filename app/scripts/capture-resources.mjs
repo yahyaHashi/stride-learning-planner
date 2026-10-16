@@ -1,0 +1,19 @@
+import {chromium} from '@playwright/test';
+import {fileURLToPath} from 'node:url';
+import {mkdir,writeFile} from 'node:fs/promises';
+const circle='18000000-0000-4000-8000-000000000001',owner='00000000-0000-4000-8000-000000000001',root=`http://127.0.0.1:3000/preview/community/${circle}/resources`;
+const body='## Our practice routine\n\nAfter each lesson, we’ll try one small exercise and write down any questions.\n\n## Questions to revisit\n\n- What did we understand?\n- What needs another example?\n- What can we practise next?';
+const learning={profile:{display_name:'Learner',timezone:'Africa/Mogadishu',onboarding_step:4,interests:[],learning_goal:null,daily_goal_minutes:30},courses:[],sessions:[],rests:[]};
+const community={circles:[{id:circle,owner_id:owner,name:'Our Data Learning Journey',topic:'Data Science',program_type:'certificate',program_name:'Data foundations',program_url:null,description:'',visibility:'private'}],members:[{circle_id:circle,user_id:owner}],posts:[],resources:[],bookmarks:[],resource_bookmarks:[]};
+const resources=['link','note','file'].map((kind,i)=>({id:`24000000-0000-4000-8000-${String(i+1).padStart(12,'0')}`,circle_id:circle,user_id:owner,title:['Python practice reference','Our study notes','Practice checklist.pdf'][i],kind,content:["https://example.org/python",body,`${circle}/${owner}/24000000-0000-4000-8000-000000000003/checklist.pdf`][i],description:['A reference to revisit during practice.','Ideas and questions from our sessions.','A checklist for our learning sessions.'][i],file_name:kind==='file'?'Practice checklist.pdf':null,file_size:kind==='file'?24:null,file_type:kind==='file'?'application/pdf':null,created_at:'2026-10-11T10:00:00Z'}));
+const browser=await chromium.launch();const context=await browser.newContext({viewport:{width:1536,height:1024},deviceScaleFactor:1});const page=await context.newPage();
+const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400) errors.push(`${r.status()} ${r.url()}`)});
+await page.addInitScript(({learning,community})=>{if(!localStorage.getItem('stride-preview-v1'))localStorage.setItem('stride-preview-v1',JSON.stringify(learning));if(!localStorage.getItem('stride-community-v1'))localStorage.setItem('stride-community-v1',JSON.stringify(community));},{learning,community});
+const directory=new URL('../../docs/verification/resources/',import.meta.url);await mkdir(directory,{recursive:true});const geometry={};
+for(const [name,suffix] of [['23-community-resources',''],['24-add-resource','/new'],['26-add-note','/new?type=note'],['27-add-file','/new?type=file'],['25-resources-populated',''],['28-resource-details','/24000000-0000-4000-8000-000000000002']]){
+ if(name==='25-resources-populated')await page.evaluate(resources=>{const data=JSON.parse(localStorage.getItem('stride-community-v1'));data.resources=resources;localStorage.setItem('stride-community-v1',JSON.stringify(data));},resources);
+ await page.goto(root+suffix);await page.locator('main h1').waitFor();await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(300);
+ await page.screenshot({path:fileURLToPath(new URL(name+'.png',directory)),fullPage:false});
+ geometry[name]=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth,boxes:Object.fromEntries(['main h1','.resource-form-grid','.resource-form','.resource-types','.resource-field','.resource-description','.resource-form footer','.resource-sharing-tip','.resource-library-heading','.resource-search-filters','.resource-library-empty','.resource-list','.resource-detail-grid','.resource-note-card'].map(s=>{const e=document.querySelector(s);if(!e)return[s,null];const r=e.getBoundingClientRect();return[s,{x:r.x,y:r.y,width:r.width,height:r.height}]}))}));
+}
+await writeFile(new URL('geometry.json',directory),JSON.stringify({geometry,errors},null,2)+'\n');await browser.close();console.log(JSON.stringify({geometry,errors},null,2));

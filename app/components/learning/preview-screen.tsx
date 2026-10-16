@@ -1,0 +1,34 @@
+'use client';
+import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import { useLearning } from './provider';
+import { CommunityScreen } from '@/components/community/community-screen';
+import { StudyScreen } from '@/components/study/study-screen';
+import { AuthScreen } from '@/components/auth/auth-screen';
+import { OnboardingScreen } from '@/components/onboarding/onboarding-screen';
+import { Dashboard } from '@/components/dashboard/dashboard';
+import { CoursesScreen, CourseDetailsScreen } from '@/components/courses/courses-screen';
+import { PlannerScreen, PlanSessionScreen, PlannedSessionScreen, SessionHistoryScreen } from '@/components/planner/planner-screen';
+import { LearnerProfileScreen } from '@/components/account/learner-profile-screen';
+import { RankingsScreen } from '@/components/rankings/rankings-screen';
+import { ProfileScreen } from '@/components/account/profile-screen';
+import { SettingsScreen, type SettingsView } from '@/components/settings/settings-screen';
+import { nextLearningPath, type Step } from '@/lib/learning/model';
+export function PreviewScreen({ screen }: { screen: string[] }) {
+  const { ready, data, path } = useLearning();
+  const router = useRouter();
+  useEffect(() => { if (ready && ['dashboard', 'courses', 'planner', 'study', 'community', 'rankings', 'account', 'settings', 'notifications'].includes(screen[0]) && data.profile.onboarding_step < 4) router.replace(path(nextLearningPath(data.profile.onboarding_step))); }, [ready,data.profile.onboarding_step,path,router,screen]);
+  if (!ready) return <div className="loading-screen" role="status">Opening your learning preview…</div>;
+  if (screen[0] === 'onboarding') return <OnboardingScreen key={screen[1]} step={screen[1] as Step} />;
+  if (screen[0] === 'dashboard') return <Dashboard />;
+  if (screen[0] === 'planner') return screen[1] === 'history' ? <SessionHistoryScreen /> : screen[1] === 'new' ? <PlanSessionScreen /> : screen[1] ? screen[2] === 'edit' ? <PlanSessionScreen sessionId={screen[1]} /> : <PlannedSessionScreen sessionId={screen[1]} /> : <PlannerScreen />;
+  if (screen[0] === 'community') return <CommunityScreen screen={screen.slice(1)} />;
+  if (screen[0] === 'learners') return <LearnerProfileScreen id={screen[1]} />;
+  if (screen[0] === 'rankings') return <RankingsScreen view={screen.slice(1).join('/') === 'circles/all-time' ? 'circles-all-time' : screen[1] === 'all-time' ? 'all-time' : screen[1] === 'circles' ? 'circles' : 'week'} />;
+  if (screen[0] === 'account') return <ProfileScreen edit={screen[1] === 'edit'} />;
+  if (screen[0] === 'settings') return <SettingsScreen view={(screen[1] ?? 'preferences') as SettingsView} />;
+  if (screen[0] === 'notifications') return <SettingsScreen view="inbox" />;
+  if (screen[0] === 'study') return <StudyScreen courseId={screen[1]} />;
+  if (screen[0] === 'courses') return screen[1] ? <CourseDetailsScreen courseId={screen[1]} /> : <CoursesScreen />;
+  return <AuthScreen mode={screen[0] as Parameters<typeof AuthScreen>[0]['mode']} />;
+}

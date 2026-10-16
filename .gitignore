@@ -1,0 +1,35 @@
+.DS_Store
+/tmp/
+
+# Local configuration and credentials (including files outside app/).
+**/.env*
+!**/.env.example
+**/.npmrc.local
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# Dependencies, generated output, and machine-local state.
+**/node_modules/
+**/.next/
+**/.vinext/
+**/dist/
+**/out/
+**/coverage/
+**/test-results/
+**/playwright-report/
+**/.vercel/
+**/.wrangler/
+**/supabase/.temp/
+**/supabase/.branches/
+**/.sites-runtime/
+**/.agents/
+**/.codex/
+**/outputs/
+**/work/
+*.tsbuildinfo
+*.log
+
+# Delivery archives duplicate the source assets and may exceed GitHub's file limit.
+*.zip

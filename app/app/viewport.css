@@ -1,0 +1,336 @@
+/* The approved viewport-sized presentation replaces the original 1024px minimum. */
+.split-layout { display: grid; min-height: 100svh; height: 100svh; }
+.split-main { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 80px clamp(24px, 4vw, 64px) 28px; }
+.split-main > .stride-logo { position: absolute; top: clamp(20px, 4svh, 40px); left: clamp(24px, 4vw, 64px); width: 150px; }
+.split-main .auth-content { margin: 0; width: 100%; max-width: 540px; }
+.split-main .auth-content h1 { font-size: clamp(32px, 4vw, 58px); line-height: 1.08; letter-spacing: -1.5px; white-space: normal; }
+.split-main .auth-login h1 { font-size: clamp(38px, 4.5vw, 64px); }
+.split-main .auth-subtitle { font-size: 21px; line-height: 1.4; margin-top: 12px; }
+.split-main .auth-entry { margin-top: 28px; }
+.auth-social { margin-bottom: 18px; }
+.google-button { display: flex; align-items: center; justify-content: center; gap: 12px; width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #cdd5df; border-radius: 9px; background: #fff; color: #1b3152; font-size: 16px; font-weight: 600; cursor: pointer; }
+.google-button svg { color: #0a66c2; flex-shrink: 0; }
+.google-button:hover { background: #f2f7fc; border-color: #0a66c2; }
+.google-button:focus-visible { outline: 3px solid #0a66c2; outline-offset: 3px; }
+.google-button:disabled { cursor: wait; opacity: .65; }
+.split-main .auth-social button { min-height: 48px; }
+.auth-divider { display: flex; align-items: center; gap: 12px; margin-top: 14px; color: #697392; font-size: 12px; line-height: 1.4; }
+.auth-divider::before, .auth-divider::after { content: ''; flex: 1; height: 1px; background: #e7e7ef; }
+.split-main .field { gap: 7px; }
+.split-main .field label { font-size: 16px; }
+.split-main .field input, .split-main .field select { height: 48px; padding: 10px 15px; font-size: 16px; }
+.split-main .field-help { font-size: 12px; }
+.split-main .auth-form > .field + .field { margin-top: 20px; }
+.split-main .primary-button { min-height: 48px; padding: 11px 18px; font-size: 18px; border-radius: 9px; }
+.split-main .auth-signup .primary-button { margin-top: 24px; }
+.split-main .password-field input { padding-right: 54px; }
+.split-main .password-field > button { width: 48px; }
+.split-main .password-field .stride-icon { width: 24px; height: 24px; }
+.split-main .forgot-link { font-size: 15px; margin: 14px 0 22px; }
+.split-main .agreement { font-size: 12px; margin: 18px 0; }
+.split-main .auth-alternate { font-size: 16px; margin-top: 18px; padding-top: 18px; }
+.split-main .auth-signup .auth-alternate { margin-top: 0; }
+.split-main .auth-login .agreement { margin: 4px 0 0; font-size: 12px; line-height: 1.4; }
+.split-main .auth-login .auth-alternate { margin-top: 6px; padding-top: 6px; }
+.split-main .preview-auth-note { font-size: 10px; margin-top: 12px; }
+.split-main .auth-info { margin-top: 24px; gap: 18px; font-size: 15px; }
+.split-layout .split-art { justify-content: center; padding: 32px 0; }
+.split-art .illustration-frame { height: min(62svh, 620px); flex-shrink: 1; min-height: 0; }
+.split-art .spark-art { width: 100%; height: 100%; object-fit: contain; }
+.split-art .art-caption { padding-top: 12px; }
+.split-art .art-caption h2 { font-size: clamp(30px, 3.2vw, 48px); line-height: 1.06; letter-spacing: -1px; }
+.split-art .art-caption > img { height: 18px; margin-top: 10px; width: 66%; }
+.split-main .skip-link { top: clamp(28px, 5svh, 48px); right: clamp(24px, 4vw, 64px); font-size: 15px; }
+.split-main .onboarding-content { width: 100%; max-width: 600px; margin: 0; }
+.split-main .step-label { font-size: 13px; }
+.split-main .onboarding-content h1 { font-size: clamp(32px, 3.5vw, 52px); line-height: 1.05; margin-top: 14px; letter-spacing: -1.2px; white-space: normal; }
+.split-main .onboarding-subtitle { font-size: 20px; margin-top: 10px; line-height: 1.35; white-space: normal; }
+.split-main .onboarding-helper { font-size: 13px; margin-top: 6px; line-height: 1.4; }
+.split-main .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; gap: 10px; }
+.split-main .choice-card { min-height: 60px; padding: 12px 15px; gap: 12px; font-size: 17px; }
+.split-main .choice-card.selected { padding: 11.5px 14.5px; }
+.split-main .choice-card > .stride-icon { width: 30px; height: 30px; }
+.split-main .selection-indicator { width: 21px; height: 21px; font-size: 13px; }
+.split-main .selection-count { font-size: 12px; margin: 12px 0 16px; }
+.split-main .choice-list { margin-top: 20px; gap: 10px; }
+.split-main .choice-list .choice-card { min-height: 60px; }
+.split-main .choice-card small { font-size: 12px; line-height: 1.3; margin-top: 3px; }
+.split-main .onboarding-content form > .primary-button { margin-top: 18px; }
+.split-main .onboarding-interests form > .primary-button { margin-top: 0; }
+.split-main .back-link, .split-main .later-link { font-size: 14px; margin-top: 14px; }
+.split-main .onboarding-first-course .back-link { margin-top: 10px; }
+.split-main .course-form { margin-top: 20px; }
+.split-main .course-form .field { margin-bottom: 14px; }
+.split-main .course-form .field:last-of-type { margin-bottom: 0; }
+.onboarding-footer, .time-reassurance, .course-note { display: none; }
+.split-auth ~ .preview-badge { display: none; }
+.preview-badge { font-size: 9px; padding: 3px 7px; bottom: 5px; }
+
+/* Dashboard: four overview regions share the available viewport height. */
+.dashboard-shell { --rail-width: clamp(200px, 17.4vw, 267px); min-height: 100svh; }
+.dashboard-sidebar { width: var(--rail-width); padding-top: 26px; padding-bottom: 20px; }
+.dashboard-sidebar .stride-logo { width: 135px; }
+.dashboard-sidebar nav { gap: 8px; margin-top: 26px; }
+.dashboard-sidebar .nav-item { min-height: 48px; font-size: 18px; padding-top: 10px; padding-bottom: 10px; gap: 20px; }
+.dashboard-sidebar .account-button { font-size: 16px; gap: 17px; }
+.dashboard-sidebar .nav-item:disabled, .dashboard-header button:disabled { display: none; }
+.dashboard-main { width: calc(100% - var(--rail-width)); margin-left: var(--rail-width); }
+.dashboard-header { height: 64px; font-size: 18px; padding: 12px 24px; }
+.dashboard-header .neutral-avatar { width: 38px; height: 38px; }
+.dashboard-content { height: calc(100svh - 64px); display: grid; grid-template-rows: minmax(120px, 1.1fr) minmax(68px, .42fr) minmax(230px, 1.2fr) minmax(112px, .65fr); gap: 14px; padding: 0 24px 22px; }
+.dashboard-content > * { margin-top: 0; min-height: 0; }
+.dashboard-content .welcome-panel { height: auto; min-height: 0; padding: 22px 32px; }
+.dashboard-content .welcome-panel > div { transform: none; max-width: 72%; }
+.dashboard-content .welcome-panel h1 { font-size: clamp(34px, 5.4svh, 64px); white-space: normal; line-height: 1.05; }
+.dashboard-content .welcome-panel p { font-size: clamp(20px, 3svh, 32px); white-space: normal; margin-top: 8px; letter-spacing: -.7px; }
+.dashboard-content .welcome-panel span { font-size: 17px; margin-top: 8px; }
+.dashboard-content .welcome-panel > img { width: clamp(260px, 28vw, 490px); height: 100%; max-height: 270px; bottom: 0; }
+.dashboard-content .progress-summaries { gap: 14px; }
+.dashboard-content .progress-summaries > div:nth-child(n) { min-height: 0; padding: 12px 18px; gap: 17px; }
+.dashboard-content .progress-summaries > div:nth-child(n) .stat-icon, .dashboard-content .progress-summaries .stride-icon { width: 44px; height: 44px; }
+.dashboard-content .progress-summaries strong { font-size: 25px; white-space: normal; }
+.dashboard-content .progress-summaries small { font-size: 13px; white-space: normal; }
+.dashboard-content .dashboard-middle { gap: 14px; grid-template-columns: 1.55fr 1fr; }
+.dashboard-content .dashboard-card { padding: 14px 18px; }
+.dashboard-content .dashboard-card h2 { font-size: clamp(24px, 2.8svh, 30px); line-height: 1.15; white-space: normal; }
+.dashboard-content .card-heading .text-link { font-size: 14px; }
+.dashboard-content .course-thumbnail { width: 64px; height: 64px; border-radius: 12px; }
+.dashboard-content .course-overview { margin-top: 10px; gap: 14px; }
+.dashboard-content .course-overview > div { min-width: 0; }
+.dashboard-content .course-overview h3 { font-size: 19px; letter-spacing: -.4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.dashboard-content .course-overview p { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dashboard-content .course-status { font-size: 12px; padding: 3px 10px; margin-top: 5px; }
+.dashboard-content .course-progress { font-size: 13px; margin-top: 8px; gap: 12px; }
+.dashboard-content .progress-track { height: 8px; }
+.dashboard-content .course-actions { margin-top: 12px; gap: 12px; flex-wrap: nowrap; }
+.dashboard-content .course-actions .primary-button { min-width: 150px; min-height: 44px; padding: 8px 12px; font-size: 16px; gap: 9px; }
+.dashboard-content .course-actions .stride-icon { width: 20px; height: 20px; }
+.dashboard-content .platform-note { font-size: 12px; white-space: normal; }
+.dashboard-content .course-actions > .text-link { font-size: 14px; }
+.dashboard-content .goal-summary { margin-top: 10px; gap: 18px; }
+.dashboard-content .goal-ring { width: 88px; height: 88px; padding: 15px; }
+.dashboard-content .goal-value { font-size: 48px; }
+.dashboard-content .goal-denominator { font-size: 24px; }
+.dashboard-content .goal-summary p { font-size: 13px; white-space: normal; }
+.dashboard-content .outline-button { min-height: 44px; font-size: 16px; margin-top: 12px; gap: 12px; }
+.dashboard-content .outline-button .stride-icon { width: 21px; height: 21px; }
+.dashboard-content .community-card { grid-template-columns: .85fr 1fr 1fr; gap: 14px; }
+.dashboard-content .community-card > div:first-child { grid-column: auto; }
+.dashboard-content .community-card h2 { font-size: 24px; }
+.dashboard-content .community-card > div:first-child p { display: none; }
+.dashboard-content .community-suggestion { padding: 12px; gap: 12px; align-items: center; }
+.dashboard-content .community-icon { width: 50px; height: 54px; border-radius: 12px; }
+.dashboard-content .community-icon > img, .dashboard-content .community-icon .stride-icon { width: 32px; height: 32px; }
+.dashboard-content .community-suggestion h3 { font-size: 16px; white-space: normal; letter-spacing: -.3px; }
+.dashboard-content .community-suggestion p { display: none; }
+.dashboard-content .community-suggestion .text-link { font-size: 13px; margin-top: 8px; white-space: normal; }
+.dashboard-content .empty-course { padding-top: 12px; gap: 8px; }
+.dashboard-content .empty-course > .stride-icon { display: none; }
+.dashboard-content .empty-course h3 { font-size: 22px; }
+.dashboard-content .empty-course p, .dashboard-content .empty-goal p { font-size: 14px; }
+.dashboard-content .empty-course .primary-button, .dashboard-content .empty-goal .primary-button { min-height: 44px; font-size: 16px; margin-top: 4px; }
+.dashboard-content .empty-goal { padding-top: 20px; gap: 18px; }
+
+@media (max-height: 760px) {
+  .split-main { padding-top: 68px; padding-bottom: 22px; }
+  .split-main .auth-subtitle { font-size: 18px; }
+  .split-main .onboarding-content h1 { font-size: clamp(30px, 3vw, 44px); }
+  .split-main .onboarding-subtitle { font-size: 18px; }
+  .split-main .choice-card small { display: none; }
+  .split-main .choice-list .choice-card { min-height: 52px; }
+  .split-main .choice-list { gap: 8px; margin-top: 16px; }
+  .split-main .course-form { margin-top: 14px; }
+  .dashboard-content .welcome-panel span, .dashboard-content .platform-note { display: none; }
+  .dashboard-content .course-status { display: none; }
+  .dashboard-content .progress-summaries small { display: none; }
+  .dashboard-content .community-suggestion p, .dashboard-content .community-card > div:first-child p { display: none; }
+}
+@media (max-width: 1100px) and (min-width: 901px) {
+  .dashboard-sidebar .nav-item { padding-left: 16px; padding-right: 16px; gap: 16px; font-size: 16px; }
+  .dashboard-sidebar .account-button { gap: 13px; }
+  .dashboard-content { padding-left: 18px; padding-right: 18px; gap: 12px; }
+  .dashboard-content .welcome-panel { padding: 20px 24px; }
+  .dashboard-content .welcome-panel > div { max-width: 74%; }
+  .dashboard-content .welcome-panel h1 { font-size: 38px; }
+  .dashboard-content .welcome-panel p { font-size: 22px; }
+  .dashboard-content .welcome-panel > img { width: 250px; }
+  .dashboard-content .platform-note { display: none; }
+  .dashboard-content .community-icon { display: none; }
+  .dashboard-content .course-actions .primary-button { min-width: 0; }
+  .dashboard-content .goal-summary { gap: 12px; }
+  .dashboard-content .goal-ring { width: 70px; height: 70px; padding: 12px; }
+  .dashboard-content .goal-value { font-size: 40px; }
+  .dashboard-content .goal-denominator { font-size: 20px; }
+}
+@media (max-width: 900px) {
+  .split-layout { grid-template-columns: 1fr; }
+  .split-main { padding: 78px 28px 26px; }
+  .split-main > .stride-logo { left: 28px; top: 22px; width: 125px; }
+  .split-main .skip-link { top: 30px; right: 28px; font-size: 13px; }
+  .split-main .auth-content { max-width: 480px; }
+  .split-main .auth-content h1 { font-size: 40px; }
+  .split-main .auth-login h1 { font-size: 44px; }
+  .split-main .onboarding-content { max-width: 540px; }
+  .split-main .onboarding-content h1 { font-size: 36px; }
+  .split-main .onboarding-subtitle { font-size: 18px; }
+  .split-main .onboarding-helper { font-size: 12px; }
+  .split-main .choice-card { font-size: 16px; padding: 11px; gap: 9px; }
+  .split-main .choice-card.selected { padding: 10.5px; }
+  .split-main .choice-card > .stride-icon { width: 25px; height: 25px; }
+  .split-main .topic-grid { gap: 8px; }
+  .split-main .selection-indicator { width: 19px; height: 19px; }
+  .dashboard-sidebar { position: relative; width: 100%; padding: 14px 16px 8px; }
+  .dashboard-shell { height: 100svh; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+  .dashboard-sidebar .stride-logo { width: 110px; }
+  .dashboard-sidebar nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 10px; overflow: visible; }
+  .dashboard-sidebar .nav-item { flex-direction: column; justify-content: center; min-height: 44px; font-size: 11px; padding: 6px 3px; gap: 4px; width: 100%; }
+  .dashboard-sidebar .nav-item .stride-icon { width: 20px; height: 20px; }
+  .dashboard-main { width: 100%; margin: 0; display: grid; grid-template-rows: 48px minmax(0, 1fr); min-height: 0; }
+  .dashboard-header { height: 48px; padding: 8px 18px; font-size: 15px; }
+  .dashboard-header .neutral-avatar { width: 30px; height: 30px; }
+  .dashboard-content { height: auto; grid-template-rows: minmax(86px, .65fr) 66px minmax(232px, 1.3fr); gap: 10px; padding: 0 16px 22px; }
+  .dashboard-content .welcome-panel { padding: 18px 20px; }
+  .dashboard-content .welcome-panel > div { max-width: 100%; }
+  .dashboard-content .welcome-panel h1 { font-size: 34px; }
+  .dashboard-content .welcome-panel p { font-size: 17px; margin-top: 5px; }
+  .dashboard-content .welcome-panel span, .dashboard-content .welcome-panel > img { display: none; }
+  .dashboard-content .progress-summaries { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .dashboard-content .progress-summaries > div:nth-child(n) { padding: 8px 10px; gap: 8px; }
+  .dashboard-content .progress-summaries > div:nth-child(n) .stat-icon { width: 28px; height: 28px; }
+  .dashboard-content .progress-summaries strong { font-size: 18px; }
+  .dashboard-content .progress-summaries small { display: none; }
+  .dashboard-content .dashboard-middle { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .dashboard-content .dashboard-card { padding: 14px; }
+  .dashboard-content .dashboard-card h2 { font-size: 22px; }
+  .dashboard-content .course-actions { flex-wrap: wrap; gap: 12px; }
+  .dashboard-content .course-actions .primary-button { min-width: 0; width: 100%; }
+  .dashboard-content .course-actions > .text-link { margin-left: 0; }
+  .dashboard-content .platform-note, .dashboard-content .community-card { display: none; }
+  .dashboard-content .goal-edit { opacity: 1; }
+  .dashboard-content .goal-summary { flex-wrap: wrap; gap: 12px; }
+  .dashboard-content .goal-ring { display: none; }
+  .dashboard-content .goal-value { font-size: 46px; }
+  .dashboard-content .goal-denominator { font-size: 21px; }
+  .dashboard-content .goal-summary strong { gap: 4px; }
+  .dashboard-content .outline-button { margin-top: 18px; font-size: 15px; gap: 8px; }
+}
+@media (max-width: 480px) {
+  .split-main { padding-left: 22px; padding-right: 22px; }
+  .split-main > .stride-logo { left: 22px; }
+  .split-main .skip-link { right: 22px; }
+  .split-main .auth-content h1 { font-size: 36px; }
+  .split-main .onboarding-content h1 { font-size: 32px; }
+  .split-main .onboarding-subtitle { font-size: 16px; }
+  .split-main .choice-card { font-size: 14px; gap: 8px; }
+  .split-main .choice-card > .stride-icon { width: 23px; height: 23px; }
+  .split-main .choice-card small { font-size: 11px; }
+  .split-main .topic-grid .choice-card > .stride-icon { display: none; }
+  .split-main .choice-list .choice-card { min-height: 58px; }
+  .dashboard-content .welcome-panel h1 { font-size: 29px; }
+  .dashboard-content .welcome-panel p { font-size: 15px; }
+  .dashboard-content .progress-summaries > div:nth-child(n) { flex-direction: column; padding: 7px 5px; gap: 3px; }
+  .dashboard-content .progress-summaries > div:nth-child(n) .stat-icon { width: 25px; height: 25px; }
+  .dashboard-content .progress-summaries strong { font-size: 16px; white-space: nowrap; }
+  .dashboard-content .dashboard-card { padding: 12px; }
+  .dashboard-content .dashboard-card h2 { font-size: 20px; }
+  .dashboard-content .daily-goal-card h2 { padding-right: 20px; font-size: 18px; }
+  .dashboard-content .card-heading .text-link { font-size: 0; }
+  .dashboard-content .card-heading .text-link .stride-icon { width: 18px; height: 18px; }
+  .dashboard-content .course-thumbnail { display: none; }
+  .dashboard-content .course-overview h3 { font-size: 16px; }
+  .dashboard-content .course-overview p { font-size: 12px; }
+  .dashboard-content .course-actions .primary-button { font-size: 14px; }
+  .dashboard-content .course-actions .primary-button .stride-icon, .dashboard-content .outline-button .stride-icon { display: none; }
+  .dashboard-content .goal-value { font-size: 36px; }
+  .dashboard-content .goal-denominator { font-size: 18px; }
+  .dashboard-content .goal-summary p { font-size: 12px; }
+  .dashboard-content .outline-button { font-size: 13px; padding: 8px; }
+  .dashboard-content .empty-course h3 { font-size: 18px; }
+  .dashboard-content .empty-course h3, .dashboard-content .empty-course p, .dashboard-content .empty-goal p { display: none; }
+}
+@media (max-height: 640px) {
+  .split-main { padding-top: 54px; padding-bottom: 16px; }
+  .split-main > .stride-logo { top: 16px; width: 110px; }
+  .split-main .skip-link { top: 23px; }
+  .split-main .auth-content h1, .split-main .onboarding-content h1 { font-size: 30px; }
+  .split-main .auth-subtitle { display: none; }
+  .split-main .form-error { font-size: 12px; margin: 8px 0; }
+  .split-main .auth-entry { margin-top: 18px; }
+  .split-main .auth-form > .field + .field { margin-top: 14px; }
+  .split-main .auth-alternate { margin-top: 12px; padding-top: 12px; }
+  .split-main .agreement { margin: 12px 0; }
+  .split-main .auth-signup .primary-button { margin-top: 18px; }
+  .split-main .preview-auth-note { margin-top: 8px; }
+  .split-main .onboarding-content h1 { margin-top: 8px; }
+  .split-main .onboarding-subtitle { font-size: 15px; margin-top: 6px; }
+  .split-main .onboarding-first-course .onboarding-helper { display: none; }
+  .split-main .choice-list .choice-card { min-height: 46px; }
+  .split-main .choice-card small { display: none; }
+  .split-main .topic-grid { margin-top: 14px; }
+  .split-main .course-form .field { margin-bottom: 10px; }
+  .split-main .course-form .field input, .split-main .course-form .field select { height: 44px; }
+  .split-main .back-link, .split-main .later-link { margin-top: 10px; }
+  .dashboard-content { gap: 10px; padding-bottom: 18px; grid-template-rows: minmax(90px, 1fr) 60px minmax(202px, 1.4fr) 94px; }
+  .dashboard-content .welcome-panel h1 { font-size: 34px; }
+  .dashboard-content .welcome-panel p { font-size: 18px; }
+  .dashboard-content .community-suggestion { padding: 9px; }
+  .dashboard-content .community-suggestion h3 { font-size: 14px; }
+  .dashboard-content .community-icon { width: 40px; height: 44px; }
+  .dashboard-content .course-thumbnail { width: 52px; height: 52px; }
+  .dashboard-content .goal-ring { width: 74px; height: 74px; padding: 13px; }
+}
+@media (max-width: 900px) and (max-height: 640px) {
+  .split-main .optional-course-link { display: none; }
+  .dashboard-content { grid-template-rows: 76px 58px minmax(220px, 1fr); }
+  .dashboard-content .welcome-panel { padding: 12px 16px; }
+  .dashboard-content .welcome-panel h1 { font-size: 26px; }
+  .dashboard-content .welcome-panel p { font-size: 14px; }
+  .dashboard-content .dashboard-card h2 { font-size: 18px; }
+  .dashboard-content .course-status { display: none; }
+  .dashboard-content .course-overview h3 { font-size: 15px; line-height: 1.2; }
+  .dashboard-content .course-actions { margin-top: 10px; gap: 8px; }
+  .dashboard-content .course-actions .primary-button { font-size: 13px; }
+  .dashboard-content .course-actions > .text-link { font-size: 12px; }
+  .dashboard-content .outline-button { font-size: 12px; }
+}
+
+/* Keep the added account option within the approved single-screen layout. */
+@media (max-height: 760px) {
+  .split-main .auth-content h1 { font-size: clamp(30px, 3vw, 44px); }
+  .split-main .auth-entry { margin-top: 18px; }
+  .split-main .auth-social { margin-bottom: 12px; }
+  .split-main .auth-divider { margin-top: 10px; }
+  .split-main .auth-form > .field + .field { margin-top: 14px; }
+  .split-main .auth-signup .field-help { display: none; }
+  .split-main .auth-signup .primary-button { margin-top: 16px; }
+  .split-main .agreement { margin: 12px 0; }
+  .split-main .auth-alternate { padding-top: 12px; }
+  .split-main .auth-form .form-error { font-size: 13px; margin: 8px 0; }
+}
+@media (max-width: 900px) and (max-height: 760px) {
+  .split-main .auth-subtitle { display: none; }
+  .split-main .auth-content h1 { font-size: 30px; }
+  .split-main .auth-social button { min-height: 44px; }
+  .split-main .google-button { min-height: 44px; padding: 8px 12px; font-size: 14px; }
+  .split-main .auth-form input { height: 44px; }
+}
+@media (max-width: 900px) and (max-height: 640px) {
+  .split-main .auth-content h1 { font-size: 28px; letter-spacing: -1px; }
+  .split-main .auth-entry { margin-top: 12px; }
+  .split-main .auth-social { margin-bottom: 8px; }
+  .split-main .auth-divider { margin-top: 6px; }
+  .split-main .auth-form > .field + .field { margin-top: 8px; }
+  .split-main .auth-signup .primary-button { min-height: 44px; margin-top: 10px; }
+  .split-main .agreement { margin: 8px 0; }
+  .split-main .auth-alternate { padding-top: 8px; }
+  .split-main .auth-form .form-error { font-size: 12px; }
+  .split-main .auth-divider { font-size: 11px; }
+  .split-main .forgot-link { margin: 10px 0 14px; }
+  .split-main .agreement { font-size: 11px; }
+  .split-main .auth-alternate { font-size: 14px; margin-top: 10px; }
+  .split-main .auth-signup .auth-alternate { margin-top: 0; }
+  .split-main .preview-auth-note { margin-top: 6px; font-size: 9px; }
+}
+
+/* Keep OAuth separate from the saved-password form, with the same spacing. */
+.split-main .auth-entry .auth-form { margin-top: 0; }

@@ -1,0 +1,66 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useState, type FormEvent } from "react";
+import { Dashboard } from "@/components/dashboard/dashboard";
+import { useLearning } from "@/components/learning/provider";
+import { Icon, PrimaryButton, ErrorMessage } from "@/components/learning/primitives";
+import { goals } from "@/lib/learning/model";
+import { postJSON } from "@/lib/http-client";
+import { PreferredTimePicker } from "@/components/settings/preferred-time-picker";
+import { TimeZonePicker } from "@/components/settings/time-zone-picker";
+import { NotificationInbox } from "@/components/settings/notification-inbox";
+
+import { PlatformConnections } from "./platform-connections";
+import type { ConnectionSummary } from "@/lib/integrations/model";
+
+export type SettingsView = "preferences" | "notifications" | "account" | "change-password" | "help" | "inbox" | "connections";
+type NoticeKey = "planned" | "group" | "replies" | "weekly";
+const noticeRows: {key:NoticeKey; title:string; detail:string}[] = [
+  {key:"planned",title:"Planned study sessions",detail:"Reminders for sessions in your Planner."},
+  {key:"group",title:"Group sessions",detail:"New sessions and reminders in your study groups."},
+  {key:"replies",title:"Replies",detail:"When someone replies to your discussion."},
+  {key:"weekly",title:"Weekly learning summary",detail:"A summary of sessions you completed last week."},
+];
+const weekdays=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+const defaultNotices=Object.fromEntries(noticeRows.map(row=>[row.key,{in_app:row.key!=="weekly",email:false}])) as Record<NoticeKey,{in_app:boolean;email:boolean}>;
+const faqs=[
+  ["How do I add a course?","Go to My Courses and choose Add a course. You can track courses from Coursera or another platform."],
+  ["Can I change my learning target?","Yes. Open Settings → Learning preferences and choose a daily target, then save your changes."],
+  ["How do I plan a study session?","Open Planner, choose Plan a session, then select your course, date, time, and focus."],
+  ["How do I invite friends to my community?","Open a community you own, choose Invite friends, and share its invitation link. Email delivery is not connected yet."],
+  ["How do I manage notifications?","Open Settings → Notifications to choose your in-app updates. Study reminders and group updates appear under the bell when available."],
+];
+
+function SettingsTabs({active}:{active:SettingsView}) { const {path}=useLearning();return <nav className="settings-tabs" aria-label="Settings sections"><Link aria-current={active==='preferences'?'page':undefined} href={path('/settings')}>Learning preferences</Link><Link aria-current={active==='notifications'?'page':undefined} href={path('/settings/notifications')}>Notifications</Link><Link aria-current={active==='connections'?'page':undefined} href={path('/settings/connections')}>Learning platforms</Link><Link aria-current={active==='account'?'page':undefined} href={path('/settings/account')}>Account</Link></nav>; }
+function PageActions({busy,cancel}:{busy:boolean;cancel:()=>void}) {return <footer className="settings-actions"><PrimaryButton disabled={busy}>{busy?'Saving…':'Save changes'}</PrimaryButton><button type="button" onClick={cancel}>Cancel</button></footer>;}
+
+function Preferences() {
+ const {data,updateProfile}=useLearning();const profile=data.profile;
+ const [goal,setGoal]=useState(profile.learning_goal??'');const [target,setTarget]=useState(profile.daily_goal_minutes??0);
+ const [days,setDays]=useState(profile.preferred_study_days??[]);const [time,setTime]=useState(profile.preferred_study_time?.slice(0,5)??'');const [zone,setZone]=useState(profile.timezone);
+ const [busy,setBusy]=useState(false),[message,setMessage]=useState(''),[error,setError]=useState('');
+ function reset(){setGoal(profile.learning_goal??'');setTarget(profile.daily_goal_minutes??0);setDays(profile.preferred_study_days??[]);setTime(profile.preferred_study_time?.slice(0,5)??'');setZone(profile.timezone);setMessage('');setError('');}
+ async function save(event:FormEvent<HTMLFormElement>){event.preventDefault();setBusy(true);setError('');setMessage('');try{await updateProfile({learning_goal:goal||null,daily_goal_minutes:target||null,preferred_study_days:days,preferred_study_time:time||null,timezone:zone});setMessage('Learning preferences saved. Planner sessions are added separately.');}catch(cause){setError(cause instanceof Error?cause.message:'Preferences could not be saved.');}finally{setBusy(false);}}
+ return <><h1>Settings</h1><SettingsTabs active="preferences"/><form onSubmit={save}><section className="settings-panel settings-routine"><h2>Your learning routine</h2><div className="settings-two-columns"><div><label>Main learning goal<select value={goal} onChange={event=>setGoal(event.target.value)}><option value="">Choose a goal</option>{goals.map(item=><option key={item.id} value={item.id}>{item.label}</option>)}</select></label><fieldset><legend>Daily learning target</legend><div className="settings-targets">{[15,30,45,60].map(value=><button type="button" key={value} aria-pressed={target===value} onClick={()=>setTarget(value)}>{target===value&&<b aria-hidden="true">✓</b>}{value} min</button>)}</div><p>Time you aim to spend on a study day.</p></fieldset><fieldset><legend>Preferred study days</legend><div className="settings-days">{weekdays.map((day,index)=><button type="button" key={day} aria-pressed={days.includes(index)} onClick={()=>setDays(current=>current.includes(index)?current.filter(value=>value!==index):[...current,index].sort())}>{days.includes(index)&&<b aria-hidden="true">✓</b>}{day}</button>)}</div><p>Choose the days that fit your week.</p></fieldset></div><div><PreferredTimePicker value={time} onChange={setTime}/><TimeZonePicker value={zone} onChange={setZone}/><aside className="settings-note"><Icon name="calendar-days" screen="42-learning-preferences"/>These preferences help you plan. Sessions are added in your Planner.</aside></div></div></section><ErrorMessage>{error}</ErrorMessage>{message&&<p className="settings-saved" role="status">{message}</p>}<PageActions busy={busy} cancel={reset}/></form></>;
+}
+
+function NotificationPreferences(){const {data,updateProfile,path}=useLearning();const initial=Object.fromEntries(noticeRows.map(row=>[row.key,{in_app:data.profile.notification_preferences?.[row.key]?.in_app??defaultNotices[row.key].in_app,email:false}])) as Record<NoticeKey,{in_app:boolean;email:boolean}>;const [values,setValues]=useState(initial),[busy,setBusy]=useState(false),[message,setMessage]=useState(''),[error,setError]=useState('');
+ function toggle(key:NoticeKey){setValues(current=>({...current,[key]:{...current[key],in_app:!current[key].in_app}}));setMessage('');}
+ async function save(event:FormEvent<HTMLFormElement>){event.preventDefault();setBusy(true);setError('');try{await updateProfile({notification_preferences:values});setMessage('In-app notification preferences saved.');}catch(cause){setError(cause instanceof Error?cause.message:'Preferences could not be saved.');}finally{setBusy(false);}}
+ return <><h1>Settings</h1><SettingsTabs active="notifications"/><form onSubmit={save}><section className="settings-panel settings-notices"><h2>Notification preferences</h2><p>Choose what appears under your <Link href={path('/notifications')}>notification bell</Link>.</p><div className="notice-table"><div className="notice-head"><span>Update</span><span>In-app</span></div>{noticeRows.map(row=><div className="notice-row" key={row.key}><div><strong>{row.title}</strong><small>{row.detail}</small></div><label className="notice-switch"><input type="checkbox" checked={values[row.key]?.in_app??false} onChange={()=>toggle(row.key)} aria-label={`${row.title} in-app`}/><span aria-hidden="true"/></label></div>)}</div><aside className="settings-note"><Icon name="bell" screen="43-notification-settings"/>Study reminders appear about 30 minutes before a session. Email reminders are not available yet.</aside></section><ErrorMessage>{error}</ErrorMessage>{message&&<p className="settings-saved" role="status">{message}</p>}<PageActions busy={busy} cancel={()=>{setValues(initial);setMessage('');setError('');}}/></form></>;
+}
+function AccountSettings(){const {data,preview,path}=useLearning();const router=useRouter(),[busy,setBusy]=useState(false),[error,setError]=useState('');async function logout(){setBusy(true);setError('');try{if(!preview)await postJSON('/api/auth/sign-out',{});router.push(path('/log-in'));router.refresh();}catch(cause){setError(cause instanceof Error?cause.message:'Could not log out.');}finally{setBusy(false);}}
+ return <><h1>Settings</h1><SettingsTabs active="account"/><section className="settings-panel account-settings-panel"><h2>Email address</h2><p>Use the address you sign in with.</p><div><input aria-label="Email address" readOnly value={data.account_email??''} placeholder={preview?'No account in browser preview':'Email unavailable'}/><button type="button" className="outline-button" disabled title="Email updates are not connected yet">Update email</button></div><small>Email updates are not connected yet.</small></section><section className="settings-panel account-settings-panel"><h2>Password</h2><div><input aria-label="Password status" readOnly type="text" value="Password is private"/><Link className="outline-button" href={path('/settings/change-password')}>Change password</Link></div></section><section className="settings-panel account-settings-panel"><h2>Help and guidance</h2><p>Find answers about using Stride.</p><Link className="settings-help-link" href={path('/settings/help')}>Open Help →</Link></section><footer className="settings-logout"><button type="button" className="outline-button" disabled={busy} onClick={()=>void logout()}>{busy?'Logging out…':'Log out'}</button><span>Log out on this device.</span><ErrorMessage>{error}</ErrorMessage></footer></>;
+}
+
+ function ChangePassword(){const {path}=useLearning();const [visible,setVisible]=useState<Record<string,boolean>>({});return <><Link className="settings-back" href={path('/settings/account')}><Icon name="arrow-left" screen="45-change-password"/>Back to Account</Link><h1>Change password</h1><div className="settings-password-grid"><form className="settings-panel settings-password" onSubmit={event=>event.preventDefault()}>{(['Current password','New password','Confirm new password'] as const).map((label,index)=><label key={label}>{label}{index===0&&<Link href={path('/forgot-password')}>Forgot password?</Link>}<span><input type={visible[label]?'text':'password'} autoComplete={index===0?'current-password':'new-password'} disabled aria-label={label}/><button type="button" aria-label={`${visible[label]?'Hide':'Show'} ${label.toLowerCase()}`} onClick={()=>setVisible(current=>({...current,[label]:!current[label]}))}><Icon name={visible[label]?'eye-off':'eye'} screen="45-change-password"/></button></span></label>)}<p>Account password changes are not connected yet. Use Forgot password to request a reset link.</p><footer><PrimaryButton disabled>Update password</PrimaryButton><Link href={path('/settings/account')}>Cancel</Link></footer></form><aside className="settings-password-art"><Image src="/assets/screens/45-change-password/ui/lock-key-decoration.svg" alt="" width={430} height={430} unoptimized /></aside></div></>;
+}
+
+function Help(){const {path}=useLearning();return <><Link className="settings-back" href={path('/settings/account')}><Icon name="arrow-left" screen="47-help"/>Back to Account</Link><div className="settings-help-grid"><div><h1>Help</h1><section className="settings-panel settings-faq"><h2>Using Stride</h2>{faqs.map(([question,answer],index)=><details key={question} open={index===0}><summary>{question}<span aria-hidden="true">⌄</span></summary><p>{answer}</p></details>)}</section></div><aside className="settings-quick-links"><h2>Quick links</h2>{[['book-open','My Courses','/courses'],['calendar-days','Planner','/planner'],['users','Community','/community'],['bell','Notification settings','/settings/notifications'],['book-open','Privacy Policy','/privacy'],['book-open','Terms of Use','/terms']].map(([icon,label,route])=><Link key={label} href={route === "/privacy" || route === "/terms" ? route : path(route)}><Icon name={icon} screen="47-help"/>{label}</Link>)}</aside></div></>;
+}
+
+ 
+export function SettingsScreen({view,connections}:{view:SettingsView;connections?:ConnectionSummary[]}){const section=view==='inbox'?'Notifications':`Settings / ${view==='preferences'?'Learning preferences':view==='notifications'?'Notifications':view==='account'?'Account':view==='connections'?'Learning platforms':view==='change-password'?'Account / Change password':'Help'}`;return <Dashboard section={section} variant="community"><main className={`settings-page settings-${view}`}>{view==='preferences'?<Preferences/>:view==='notifications'?<NotificationPreferences/>:view==='connections'?<><h1>Settings</h1><SettingsTabs active="connections"/><PlatformConnections connections={connections}/></>:view==='account'?<AccountSettings/>:view==='change-password'?<ChangePassword/>:view==='help'?<Help/>:<NotificationInbox/>}</main></Dashboard>;}

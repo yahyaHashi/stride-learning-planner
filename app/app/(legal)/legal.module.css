@@ -1,0 +1,24 @@
+.page { min-height: 100dvh; background: #fff; color: #12143d; font-family: var(--font-stride-ui), sans-serif; }
+.header, .footer { max-width: 1080px; margin-inline: auto; padding: 28px clamp(20px, 5vw, 48px); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.header { border-bottom: 1px solid #e6e3f0; }
+.page a { color: #535c91; text-decoration: underline; text-underline-offset: 4px; }
+.page a:hover { color: #d94b11; }
+.page a:focus-visible { outline: 2px solid #535c91; outline-offset: 4px; border-radius: 2px; }
+.header a:first-child { text-decoration: none; color: inherit; }
+.content { max-width: 76ch; margin: 40px auto 64px; padding-inline: 24px; font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.content h1 { font-family: var(--font-stride-display), sans-serif; font-size: clamp(36px, 6vw, 52px); line-height: 1.15; margin: 28px 0 16px; }
+.content h2 { font-size: 21px; line-height: 1.4; font-weight: 700; margin: 36px 0 10px; scroll-margin-top: 24px; }
+.content p { margin: 0 0 16px; }
+.content ul { list-style: disc; padding-left: 24px; margin: 12px 0 20px; }
+.content li + li { margin-top: 10px; }
+.notice { padding-bottom: 16px; border-bottom: 1px solid #e6e3f0; color: #626a88; font-size: 14px; line-height: 1.65; }
+.contents { border-block: 1px solid #e6e3f0; margin: 28px 0 36px; padding-block: 14px; }
+.contents > p { font-weight: 700; margin-bottom: 4px; font-size: 14px; }
+.contents ul { display: flex; flex-wrap: wrap; column-gap: 22px; list-style: none; padding: 0; margin: 0; }
+.contents li + li { margin-top: 0; }
+.contents a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+.header > a:last-child, .footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.content > section { scroll-margin-top: 24px; }
+.footer { border-top: 1px solid #e6e3f0; font-size: 14px; flex-wrap: wrap; }
+.footer nav { display: flex; gap: 24px; }
+@media (max-width: 480px) { .header { align-items: flex-start; } .header > a:last-child { font-size: 14px; padding-block: 10px; } .content { margin-top: 24px; } }

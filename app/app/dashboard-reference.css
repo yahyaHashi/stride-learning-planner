@@ -1,0 +1,97 @@
+/* Screen 07. Desktop dimensions scale together from the 1536 × 1024 source.
+   Scope the overview so the approved course and recovery screens keep their layout. */
+.dashboard-home, .dashboard-dialog {
+  --stride-heading-font: var(--font-stride-dashboard-display), sans-serif;
+  --stride-ui-font: var(--font-stride-dashboard-ui), sans-serif;
+  font-family: var(--stride-ui-font);
+  font-optical-sizing: auto;
+  font-synthesis: none;
+}
+.dashboard-home h1, .dashboard-home h2,
+.dashboard-home .progress-summaries strong, .dashboard-home .goal-value,
+.dashboard-home .empty-course h3,
+.dashboard-dialog [data-slot="dialog-title"] { font-weight: 650; }
+.dashboard-home .dashboard-content .welcome-panel h1 { -webkit-text-stroke: 0; }
+.dashboard-home .dashboard-content .welcome-panel span,
+.dashboard-home .progress-summaries small, .dashboard-home .community-suggestion p,
+.dashboard-home .goal-summary p, .dashboard-home .community-card > div:first-child p { font-weight: 450; }
+.dashboard-home .dashboard-content .course-overview h3,
+.dashboard-home .dashboard-content .community-suggestion h3 { font-family: var(--stride-ui-font); font-weight: 600; letter-spacing: 0; }
+@media (min-width: 901px) {
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) { --du: min(.065104167vw, .09765625svh); --rail-width: calc(267 * var(--du)); --dashboard-muted: #65709c; --dashboard-link: #6060ed; --dashboard-nav: #505d89; height: 100svh; color: #080d39; }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-sidebar { padding: calc(32 * var(--du)) calc(14 * var(--du)) calc(29 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-sidebar .stride-logo { width: calc(156 * var(--du)); height: calc(49 * var(--du)); margin-left: calc(23 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-sidebar nav { margin-top: calc(35 * var(--du)); gap: calc(11 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-sidebar .nav-item { min-height: calc(61 * var(--du)); padding: calc(14 * var(--du)) calc(23 * var(--du)); gap: calc(28 * var(--du)); font-size: calc(20 * var(--du)); line-height: 1.5; border-radius: calc(11 * var(--du)); font-weight: 500; }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-sidebar .nav-item .stride-icon { width: calc(29 * var(--du)); height: calc(29 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .nav-item:disabled, :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-header button:disabled { display: flex; cursor: default; }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .sidebar-bottom { gap: calc(10 * var(--du)); padding-top: calc(16 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .sidebar-bottom::before { margin: 0 calc(10 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-sidebar .account-button { gap: calc(28 * var(--du)); padding-left: calc(23 * var(--du)); font-size: calc(20 * var(--du)); min-height: calc(61 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .account-button .neutral-avatar { width: calc(29 * var(--du)); height: calc(29 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-header { height: calc(81 * var(--du)); padding: calc(14 * var(--du)) calc(34 * var(--du)) calc(14 * var(--du)) calc(32 * var(--du)); font-size: calc(21 * var(--du)); font-weight: 500; }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-header > div { gap: calc(35 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-header .neutral-avatar { width: calc(52 * var(--du)); height: calc(52 * var(--du)); }
+  :is(.dashboard-home, .planner-shell, .study-shell, .community-shell) .dashboard-header .stride-icon { width: calc(28 * var(--du)); height: calc(28 * var(--du)); }
+  .dashboard-home .dashboard-content { height: auto; padding: 0 calc(26 * var(--du)) calc(31 * var(--du)); grid-template-rows: auto auto auto auto; gap: 0; }
+  .dashboard-home .dashboard-content > * { margin: 0; min-height: 0; }
+  .dashboard-home .dashboard-content > .progress-summaries { margin-top: calc(19 * var(--du)); }
+  .dashboard-home .dashboard-content > .dashboard-middle { margin-top: calc(20 * var(--du)); }
+  .dashboard-home .dashboard-content > .community-card { margin-top: calc(17 * var(--du)); }
+  .dashboard-home .dashboard-content .welcome-panel { padding: calc(32 * var(--du)) calc(49 * var(--du)); border-radius: calc(14 * var(--du)); background: #fff2e7; }
+  .dashboard-home .dashboard-content .welcome-panel > div { max-width: 76%; transform: translateY(calc(-4 * var(--du))); }
+  .dashboard-home .dashboard-content .welcome-panel h1 { font-size: calc(82 * var(--du)); line-height: 1.05; letter-spacing: calc(-2 * var(--du)); white-space: nowrap; }
+  .dashboard-home .dashboard-content .welcome-panel p { font-size: calc(43 * var(--du)); line-height: 1.2; font-weight: 600; letter-spacing: calc(-1.5 * var(--du)); margin-top: calc(4 * var(--du)); white-space: nowrap; color: #6464dc; }
+  .dashboard-home .dashboard-content .welcome-panel span { display: block; font-size: calc(25 * var(--du)); margin-top: calc(8 * var(--du)); }
+  .dashboard-home .dashboard-content .welcome-panel > img { width: calc(490 * var(--du)); height: calc(255 * var(--du)); max-height: none; right: calc(10 * var(--du)); bottom: calc(6 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries { grid-template-columns: minmax(0,.966fr) repeat(2,minmax(0,1fr)); gap: calc(18 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries > div:nth-child(n) { min-height: 0; padding: calc(17 * var(--du)) calc(30 * var(--du)); gap: calc(27 * var(--du)); border-radius: calc(11 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries > div:first-child { padding-left: calc(35 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries > div:nth-child(2) { padding-left: calc(29 * var(--du)); gap: calc(31 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries > div:nth-child(3) { padding-left: calc(33 * var(--du)); gap: calc(28 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries > div:nth-child(n) .stat-icon { width: calc(57 * var(--du)); height: calc(63 * var(--du)); object-fit: contain; }
+  .dashboard-home .dashboard-content .progress-summaries > div:nth-child(2) .stat-icon { width: calc(50 * var(--du)); height: calc(52 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries > div:nth-child(3) .stat-icon { width: calc(48 * var(--du)); height: calc(62 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-summaries strong { font-size: calc(30 * var(--du)); line-height: 1.15; white-space: nowrap; }
+  .dashboard-home .dashboard-content .progress-summaries small { display: block; font-size: calc(18 * var(--du)); margin-top: calc(4 * var(--du)); white-space: nowrap; }
+  .dashboard-home .dashboard-content .dashboard-middle { grid-template-columns: minmax(0,754fr) minmax(0,448fr); gap: calc(16 * var(--du)); }
+  .dashboard-home .dashboard-content .dashboard-card { padding: calc(12 * var(--du)) calc(24 * var(--du)) calc(21 * var(--du)); border-radius: calc(12 * var(--du)); }
+  .dashboard-home .dashboard-content .dashboard-card h2 { font-size: calc(36 * var(--du)); line-height: 1.2; letter-spacing: calc(-.9 * var(--du)); white-space: nowrap; }
+  .dashboard-home .dashboard-content .card-heading .text-link { font-size: calc(18 * var(--du)); gap: calc(8 * var(--du)); }
+  .dashboard-home .card-heading .stride-icon { width: calc(20 * var(--du)); height: calc(20 * var(--du)); }
+  .dashboard-home .dashboard-content .course-overview { margin-top: calc(17 * var(--du)); gap: calc(21 * var(--du)); padding-left: calc(2 * var(--du)); }
+  .dashboard-home .dashboard-content .course-thumbnail { width: calc(103 * var(--du)); height: calc(100 * var(--du)); border-radius: calc(18 * var(--du)); }
+  .dashboard-home .dashboard-content .course-overview h3 { font-size: calc(24 * var(--du)); -webkit-line-clamp: 2; }
+  .dashboard-home .dashboard-content .course-overview p { font-size: calc(20 * var(--du)); margin-top: calc(3 * var(--du)); }
+  .dashboard-home .dashboard-content .course-status { display: inline-block; font-size: calc(16 * var(--du)); padding: calc(4 * var(--du)) calc(14 * var(--du)); margin-top: calc(8 * var(--du)); }
+  .dashboard-home .dashboard-content .course-progress { font-size: calc(17 * var(--du)); margin-top: calc(8 * var(--du)); gap: calc(18 * var(--du)); padding-left: calc(2 * var(--du)); }
+  .dashboard-home .dashboard-content .progress-track { height: calc(15 * var(--du)); }
+  .dashboard-home .dashboard-content .course-actions { margin-top: calc(18 * var(--du)); gap: calc(20 * var(--du)); padding-left: calc(2 * var(--du)); flex-wrap: nowrap; }
+  .dashboard-home .dashboard-content .course-actions .primary-button { width: auto; min-width: calc(210 * var(--du)); min-height: calc(52 * var(--du)); padding: calc(10 * var(--du)) calc(19 * var(--du)); font-size: calc(20 * var(--du)); gap: calc(14 * var(--du)); font-weight: 600; }
+  .dashboard-home .dashboard-content .course-actions .stride-icon { width: calc(24 * var(--du)); height: calc(24 * var(--du)); }
+  .dashboard-home .dashboard-content .platform-note { display: block; font-size: calc(16 * var(--du)); white-space: nowrap; }
+  .dashboard-home .dashboard-content .course-actions > .text-link { font-size: calc(18 * var(--du)); }
+  .dashboard-home .dashboard-content .daily-goal-card { padding-left: calc(26 * var(--du)); }
+  .dashboard-home .dashboard-content .goal-summary { margin-top: calc(20 * var(--du)); gap: calc(32 * var(--du)); }
+  .dashboard-home .goal-summary > div:last-child { transform: translateY(calc(-8 * var(--du))); }
+  .dashboard-home .dashboard-content .goal-ring { width: calc(123 * var(--du)); height: calc(123 * var(--du)); padding: calc(20 * var(--du)); }
+  .dashboard-home .dashboard-content .goal-value { font-size: calc(64 * var(--du)); }
+  .dashboard-home .dashboard-content .goal-denominator { font-size: calc(32 * var(--du)); letter-spacing: calc(-1 * var(--du)); }
+  .dashboard-home .goal-summary strong { gap: calc(10 * var(--du)); }
+  .dashboard-home .dashboard-content .goal-summary p { font-size: calc(18 * var(--du)); margin-top: 0; white-space: nowrap; }
+  .dashboard-home .dashboard-content .outline-button { min-height: calc(57 * var(--du)); font-size: calc(20 * var(--du)); margin-top: calc(22 * var(--du)); gap: calc(18 * var(--du)); }
+  .dashboard-home .dashboard-content .outline-button .stride-icon { width: calc(25 * var(--du)); height: calc(25 * var(--du)); }
+  .dashboard-home .dashboard-content .community-card { grid-template-columns: minmax(0,297fr) minmax(0,409fr) minmax(0,429fr); gap: calc(19 * var(--du)); padding: calc(19 * var(--du)) calc(18 * var(--du)) calc(19 * var(--du)) calc(24 * var(--du)); }
+  .dashboard-home .dashboard-content .community-card h2 { font-size: calc(33 * var(--du)); }
+  .dashboard-home .dashboard-content .community-card > div:first-child p { display: block; font-size: calc(17 * var(--du)); margin-top: calc(5 * var(--du)); }
+  .dashboard-home .dashboard-content .community-suggestion { padding: calc(19 * var(--du)) calc(18 * var(--du)); gap: calc(17 * var(--du)); align-items: flex-start; }
+  .dashboard-home .dashboard-content .community-icon { display: flex; width: calc(80 * var(--du)); height: calc(85 * var(--du)); background: #ebe6ff; border-radius: calc(18 * var(--du)); }
+  .dashboard-home .dashboard-content .community-icon-design { background: #ffecdf; color: #ff501b; }
+  .dashboard-home .dashboard-content .community-icon > img, .dashboard-home .dashboard-content .community-icon .stride-icon { width: calc(43 * var(--du)); height: calc(43 * var(--du)); object-fit: contain; }
+  .dashboard-home .dashboard-content .community-suggestion h3 { font-size: calc(20 * var(--du)); white-space: nowrap; }
+  .dashboard-home .dashboard-content .community-suggestion p { display: block; font-size: calc(16 * var(--du)); margin-top: calc(5 * var(--du)); white-space: nowrap; }
+  .dashboard-home .dashboard-content .community-suggestion .text-link { font-size: calc(18 * var(--du)); margin-top: calc(16 * var(--du)); gap: calc(8 * var(--du)); white-space: nowrap; }
+  .dashboard-home .community-suggestion .text-link .stride-icon { width: calc(21 * var(--du)); height: calc(21 * var(--du)); }
+  .dashboard-home .empty-course h3 { font-size: calc(28 * var(--du)); }
+  .dashboard-home .empty-course p, .dashboard-home .empty-goal p { font-size: calc(18 * var(--du)); }
+}

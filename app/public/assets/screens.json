@@ -1,0 +1,1318 @@
+[
+  {
+    "number": 1,
+    "id": "01-sign-up",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/01-sign-up",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/eye.svg",
+      "icons/eye-off.svg"
+    ],
+    "ui": [
+      "ui/caption-underline.svg"
+    ],
+    "illustrations": [
+      "spark-reading.png"
+    ]
+  },
+  {
+    "number": 2,
+    "id": "02-log-in",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/02-log-in",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/eye.svg",
+      "icons/eye-off.svg"
+    ],
+    "ui": [
+      "ui/caption-underline.svg"
+    ],
+    "illustrations": [
+      "spark-waving.png"
+    ]
+  },
+  {
+    "number": 3,
+    "id": "03-onboarding-interests",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/03-onboarding-interests",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/technology.svg",
+      "icons/design.svg",
+      "icons/business.svg",
+      "icons/languages.svg",
+      "icons/science.svg",
+      "icons/personal-growth.svg",
+      "icons/selected-indicator.svg",
+      "icons/selection-empty.svg"
+    ],
+    "ui": [
+      "ui/caption-underline.svg"
+    ],
+    "illustrations": [
+      "spark-curiosity.png"
+    ]
+  },
+  {
+    "number": 4,
+    "id": "04-onboarding-goal",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/04-onboarding-goal",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/chart-no-axes-column-increasing.svg",
+      "icons/book-open.svg",
+      "icons/business.svg",
+      "icons/search.svg"
+    ],
+    "ui": [
+      "ui/radio-selected.svg",
+      "ui/radio-empty.svg",
+      "ui/caption-underline.svg"
+    ],
+    "illustrations": [
+      "spark-goal.png"
+    ]
+  },
+  {
+    "number": 5,
+    "id": "05-onboarding-study-time",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/05-onboarding-study-time",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/clock.svg"
+    ],
+    "ui": [
+      "ui/radio-selected.svg",
+      "ui/radio-empty.svg",
+      "ui/caption-underline.svg"
+    ],
+    "illustrations": [
+      "spark-study-clock.png"
+    ]
+  },
+  {
+    "number": 6,
+    "id": "06-onboarding-first-course",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/06-onboarding-first-course",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/chevron-down.svg",
+      "icons/external-link.svg"
+    ],
+    "ui": [
+      "ui/caption-underline.svg"
+    ],
+    "illustrations": [
+      "spark-bookshelf.png"
+    ]
+  },
+  {
+    "number": 7,
+    "id": "07-new-user-dashboard",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/07-new-user-dashboard",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/sparkles.svg",
+      "icons/flame.svg",
+      "icons/external-link.svg",
+      "icons/arrow-right.svg",
+      "icons/palette.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg",
+      "ui/level-badge.svg",
+      "ui/daily-goal-ring.svg",
+      "ui/xp-spark.svg",
+      "ui/streak-flame.svg",
+      "ui/community-users.svg"
+    ],
+    "illustrations": [
+      "spark-dashboard.png",
+      "spark-dashboard-original.png"
+    ]
+  },
+  {
+    "number": 8,
+    "id": "08-my-courses",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/08-my-courses",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/search.svg",
+      "icons/chevron-down.svg",
+      "icons/ellipsis.svg",
+      "icons/external-link.svg",
+      "icons/arrow-right.svg",
+      "icons/pencil.svg",
+      "icons/plus.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg"
+    ],
+    "illustrations": [
+      "spark-book.png"
+    ]
+  },
+  {
+    "number": 9,
+    "id": "09-course-details",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/09-course-details",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/pencil.svg",
+      "icons/external-link.svg",
+      "icons/chart-no-axes-column-increasing.svg",
+      "icons/clock.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg",
+      "ui/book-state.svg",
+      "ui/calendar-state.svg"
+    ],
+    "illustrations": [
+      "spark-book.png"
+    ]
+  },
+  {
+    "number": 10,
+    "id": "10-study-session",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/10-study-session",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/external-link.svg",
+      "icons/play.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg",
+      "ui/timer-ready.svg"
+    ],
+    "illustrations": [
+      "spark-book.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 11,
+    "id": "11-active-study-session",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/11-active-study-session",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/external-link.svg",
+      "icons/pencil.svg",
+      "icons/pause.svg",
+      "icons/square.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg",
+      "ui/timer-active.svg"
+    ],
+    "illustrations": [
+      "spark-reading-open.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 12,
+    "id": "12-session-summary",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/12-session-summary",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/external-link.svg",
+      "icons/clock.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg"
+    ],
+    "illustrations": [
+      "spark-session-finished.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 13,
+    "id": "13-planner",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/13-planner",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/plus.svg",
+      "icons/chevron-left.svg",
+      "icons/chevron-right.svg",
+      "icons/chevron-down.svg",
+      "icons/calendar.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/clock-state.svg",
+      "ui/calendar-state.svg"
+    ],
+    "illustrations": [
+      "spark-calendar.png"
+    ]
+  },
+  {
+    "number": 14,
+    "id": "14-plan-a-session",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/14-plan-a-session",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/chevron-down.svg",
+      "icons/clock.svg",
+      "icons/hourglass.svg",
+      "icons/notebook-pen.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg"
+    ],
+    "illustrations": [
+      "spark-calendar.png"
+    ]
+  },
+  {
+    "number": 15,
+    "id": "15-planner-scheduled",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/15-planner-scheduled",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/plus.svg",
+      "icons/chevron-left.svg",
+      "icons/chevron-right.svg",
+      "icons/chevron-down.svg",
+      "icons/circle-check.svg",
+      "icons/x.svg",
+      "icons/clock.svg",
+      "icons/hourglass.svg",
+      "icons/notebook-pen.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg"
+    ],
+    "illustrations": [
+      "spark-calendar.png"
+    ]
+  },
+  {
+    "number": 16,
+    "id": "16-planned-session-details",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/16-planned-session-details",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/clock.svg",
+      "icons/hourglass.svg",
+      "icons/notebook-pen.svg",
+      "icons/repeat.svg",
+      "icons/pencil.svg",
+      "icons/external-link.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/code-course-thumbnail.svg"
+    ],
+    "illustrations": [
+      "spark-calendar.png"
+    ]
+  },
+  {
+    "number": 17,
+    "id": "17-community",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/17-community",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/plus.svg",
+      "icons/search.svg",
+      "icons/chevron-down.svg",
+      "icons/code-xml.svg",
+      "icons/chart-no-axes-column-increasing.svg",
+      "icons/business.svg",
+      "icons/arrow-right.svg",
+      "icons/message-circle-question-mark.svg",
+      "icons/message-circle.svg",
+      "icons/link.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": [
+      "spark-book.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 18,
+    "id": "18-create-community",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/18-create-community",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/chevron-down.svg",
+      "icons/award.svg",
+      "icons/arrow-right.svg",
+      "icons/message-circle.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/radio-selected.svg",
+      "ui/radio-empty.svg"
+    ],
+    "illustrations": [
+      "sparks-learning-together.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 19,
+    "id": "19-invite-friends",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/19-invite-friends",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/award.svg",
+      "icons/copy.svg",
+      "icons/arrow-right.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": [
+      "sparks-learning-together.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 20,
+    "id": "20-community-home",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/20-community-home",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/award.svg",
+      "icons/user-round-plus.svg",
+      "icons/arrow-right.svg",
+      "icons/message-circle-question-mark.svg",
+      "icons/message-circle.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/discussion-state.svg"
+    ],
+    "illustrations": [
+      "sparks-discussing.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 21,
+    "id": "21-create-post",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/21-create-post",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/bold.svg",
+      "icons/italic.svg",
+      "icons/list.svg",
+      "icons/link.svg",
+      "icons/clipboard-list.svg",
+      "icons/lightbulb.svg",
+      "icons/globe.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/radio-selected.svg",
+      "ui/radio-empty.svg"
+    ],
+    "illustrations": [
+      "spark-question-board.png",
+      "illustration-source-crop.png",
+      "drafting-panel-original.png"
+    ]
+  },
+  {
+    "number": 22,
+    "id": "22-post-details-replies",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/22-post-details-replies",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/ellipsis.svg",
+      "icons/bookmark.svg",
+      "icons/message-circle.svg",
+      "icons/chevron-down.svg",
+      "icons/bold.svg",
+      "icons/italic.svg",
+      "icons/list.svg",
+      "icons/link.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 23,
+    "id": "23-community-resources",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/23-community-resources",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/plus.svg",
+      "icons/search.svg",
+      "icons/chevron-down.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": [
+      "spark-resources.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 24,
+    "id": "24-add-resource",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/24-add-resource",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/link.svg",
+      "icons/file-text.svg",
+      "icons/file.svg",
+      "icons/external-link.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 25,
+    "id": "25-resources-populated",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/25-resources-populated",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/plus.svg",
+      "icons/search.svg",
+      "icons/chevron-down.svg",
+      "icons/link.svg",
+      "icons/file-text.svg",
+      "icons/file.svg",
+      "icons/external-link.svg",
+      "icons/ellipsis.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 26,
+    "id": "26-add-note",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/26-add-note",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/link.svg",
+      "icons/file-text.svg",
+      "icons/file.svg",
+      "icons/external-link.svg",
+      "icons/bold.svg",
+      "icons/italic.svg",
+      "icons/list.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 27,
+    "id": "27-add-file",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/27-add-file",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/link.svg",
+      "icons/file-text.svg",
+      "icons/file.svg",
+      "icons/upload.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 28,
+    "id": "28-resource-details",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/28-resource-details",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/pencil.svg",
+      "icons/ellipsis.svg",
+      "icons/file-text.svg",
+      "icons/bookmark.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 29,
+    "id": "29-community-study-plan",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/29-community-study-plan",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/plus.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/milestone-flag.svg"
+    ],
+    "illustrations": [
+      "sparks-timeline.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 30,
+    "id": "30-plan-group-session",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/30-plan-group-session",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/chevron-down.svg",
+      "icons/clock.svg",
+      "icons/globe.svg",
+      "icons/link.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 31,
+    "id": "31-group-session-details",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/31-group-session-details",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/pencil.svg",
+      "icons/clock.svg",
+      "icons/globe.svg",
+      "icons/link.svg",
+      "icons/file.svg",
+      "icons/user-round-plus.svg",
+      "icons/info.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 32,
+    "id": "32-add-shared-milestone",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/32-add-shared-milestone",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/chevron-down.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 33,
+    "id": "33-community-members",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/33-community-members",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/search.svg",
+      "icons/user-round-plus.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": [
+      "spark-invite-door.png",
+      "illustration-source-crop.png"
+    ]
+  },
+  {
+    "number": 34,
+    "id": "34-community-settings",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/34-community-settings",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/chevron-down.svg",
+      "icons/link.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 35,
+    "id": "35-community-access",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/35-community-access",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/copy.svg",
+      "icons/mail.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 36,
+    "id": "36-field-circle-preview",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/36-field-circle-preview",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/message-circle.svg",
+      "icons/file-text.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 37,
+    "id": "37-rankings",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/37-rankings",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/chevron-down.svg",
+      "icons/info.svg",
+      "icons/chevron-right.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/rank-medal-1.svg",
+      "ui/rank-medal-2.svg",
+      "ui/rank-medal-3.svg"
+    ],
+    "illustrations": [
+      "spark-trophy.png"
+    ]
+  },
+  {
+    "number": 38,
+    "id": "38-rankings-all-time",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/38-rankings-all-time",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/chevron-down.svg",
+      "icons/info.svg",
+      "icons/chevron-right.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/rank-medal-1.svg",
+      "ui/rank-medal-2.svg",
+      "ui/rank-medal-3.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 39,
+    "id": "39-circle-rankings",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/39-circle-rankings",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/chevron-down.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/people-state.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 40,
+    "id": "40-your-profile",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/40-your-profile",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/pencil.svg",
+      "icons/chart-no-axes-column-increasing.svg",
+      "icons/zap.svg",
+      "icons/flame.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": [
+      "spark-seedling.png"
+    ]
+  },
+  {
+    "number": 41,
+    "id": "41-edit-profile",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/41-edit-profile",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/upload.svg",
+      "icons/selected-indicator.svg",
+      "icons/selection-empty.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 42,
+    "id": "42-learning-preferences",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/42-learning-preferences",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/chevron-down.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/radio-selected.svg",
+      "ui/radio-empty.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 43,
+    "id": "43-notification-settings",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/43-notification-settings",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/toggle-on.svg",
+      "ui/toggle-off.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 44,
+    "id": "44-account-settings",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/44-account-settings",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-right.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 45,
+    "id": "45-change-password",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/45-change-password",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/eye.svg",
+      "icons/eye-off.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/lock-key-decoration.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 46,
+    "id": "46-notifications-inbox",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/46-notifications-inbox",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg",
+      "ui/inbox-state.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 47,
+    "id": "47-help",
+    "layout": "desktop-app-shell",
+    "basePath": "/assets/screens/47-help",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/house.svg",
+      "icons/book-open.svg",
+      "icons/calendar-days.svg",
+      "icons/users.svg",
+      "icons/trophy.svg",
+      "icons/settings.svg",
+      "icons/bell.svg",
+      "icons/arrow-left.svg",
+      "icons/chevron-up.svg",
+      "icons/chevron-down.svg"
+    ],
+    "ui": [
+      "ui/avatar-placeholder.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 48,
+    "id": "48-forgot-password",
+    "layout": "split-auth",
+    "basePath": "/assets/screens/48-forgot-password",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/chevron-left.svg"
+    ],
+    "ui": [],
+    "illustrations": [
+      "spark-mailbox.png",
+      "mailbox-panel.png"
+    ]
+  },
+  {
+    "number": 49,
+    "id": "49-check-email",
+    "layout": "centered-auth",
+    "basePath": "/assets/screens/49-check-email",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [],
+    "ui": [
+      "ui/email-state.svg",
+      "ui/top-peach-accent.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 50,
+    "id": "50-reset-password",
+    "layout": "centered-auth",
+    "basePath": "/assets/screens/50-reset-password",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [
+      "icons/eye.svg",
+      "icons/eye-off.svg"
+    ],
+    "ui": [
+      "ui/key-state.svg",
+      "ui/top-peach-accent.svg"
+    ],
+    "illustrations": []
+  },
+  {
+    "number": 51,
+    "id": "51-password-updated",
+    "layout": "centered-auth",
+    "basePath": "/assets/screens/51-password-updated",
+    "logo": "stride-logo.svg",
+    "copy": "screen-copy.json",
+    "icons": [],
+    "ui": [
+      "ui/success-state.svg",
+      "ui/top-peach-accent.svg"
+    ],
+    "illustrations": []
+  }
+]

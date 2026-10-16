@@ -1,0 +1,8 @@
+{
+  "name": "stride-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "backend:check": "npm --prefix app run backend:check"
+  }
+}
