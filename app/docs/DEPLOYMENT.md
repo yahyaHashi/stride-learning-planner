@@ -22,7 +22,7 @@ CLI checked for this setup: `npx --yes vercel@64.0.2`. First inspect `--help` fo
 4. Configure production environment variables. Make a preview deployment for inspection; do not treat its generated URL as a finalized production callback.
 5. After environment, policies and authentication settings are reviewed, deploy to Production. Record the real URL and deployment ID here. Do not use an unclaimed temporary deployment for the app's real accounts.
 
-GitHub automation is optional. This checkout currently has no commit or remote. The linked CLI upload root is `app/` (shown as `.` in Vercel); a future Git integration must set its repository root to `app/`. Do not accidentally publish `.env.local`, reference archives or tool state while creating a repository. A CLI deployment does not require inventing a Git remote.
+The project has a private GitHub repository at `yahyaHashi/stride-learning-planner`. GitHub Actions verifies pushes, while the current Vercel project still uses the CLI upload flow. If Vercel Git integration is enabled later, set its repository root to `app/`; GitHub Actions succeeding does not deploy the app. Keep `.env.local`, reference archives and tool state out of both Git and deployments.
 
 ## 3. Supabase redirect configuration
 
