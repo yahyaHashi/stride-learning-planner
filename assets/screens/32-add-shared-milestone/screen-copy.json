@@ -1,0 +1,25 @@
+{
+  "screen": "32-add-shared-milestone",
+  "title": "Add a shared milestone",
+  "heading": "Add a shared milestone",
+  "labels": [
+    "Community / Study plan",
+    "Back to Study plan",
+    "Our Data Learning Journey",
+    "Milestone title",
+    "Build our first Python mini-project",
+    "Description (optional)",
+    "Apply what we’ve learnt by building a simple expense tracker together.",
+    "Target date (optional)",
+    "Thu, Oct 15, 2026",
+    "Related resource (optional)",
+    "Select a resource",
+    "Cancel",
+    "Add milestone",
+    "Preview",
+    "Oct 15, 2026",
+    "Planned"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

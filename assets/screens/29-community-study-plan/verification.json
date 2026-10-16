@@ -1,0 +1,25 @@
+{
+  "screen": "29-community-study-plan",
+  "referenceUnchanged": true,
+  "images": [
+    {
+      "file": "sparks-timeline.png",
+      "role": "transparent-illustration",
+      "width": 2172,
+      "height": 724,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 1111165,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 310,
+      "top": 495,
+      "width": 685,
+      "height": 230,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "svgCount": 12
+}

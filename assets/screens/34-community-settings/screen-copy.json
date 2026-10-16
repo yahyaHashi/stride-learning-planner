@@ -1,0 +1,30 @@
+{
+  "screen": "34-community-settings",
+  "title": "Community settings",
+  "heading": "Community settings",
+  "labels": [
+    "Community / Manage",
+    "Back to community",
+    "Details",
+    "Access",
+    "Community name",
+    "Our Data Learning Journey",
+    "About",
+    "We are learning data skills together, sharing questions and supporting steady practice.",
+    "Field",
+    "Data Science",
+    "Shared learning goal",
+    "Professional certificate",
+    "Program name (optional)",
+    "Enter a program name",
+    "Program link (optional)",
+    "Paste a link",
+    "Cancel",
+    "Save changes",
+    "Invitation-based community",
+    "People join through your invitation link.",
+    "Manage invitations"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

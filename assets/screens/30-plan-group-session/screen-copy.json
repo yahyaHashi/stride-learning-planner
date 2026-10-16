@@ -1,0 +1,32 @@
+{
+  "screen": "30-plan-group-session",
+  "title": "Plan a group session",
+  "heading": "Plan a group session",
+  "labels": [
+    "Community / Our Data Learning Journey",
+    "Back to Study plan",
+    "Our Data Learning Journey",
+    "Session title",
+    "Python practice together",
+    "Learning focus",
+    "Work through beginner exercises and discuss questions.",
+    "Related resource (optional)",
+    "Select a resource",
+    "Date",
+    "Thu, Oct 8, 2026",
+    "8:00–8:45 PM",
+    "Start time",
+    "8:00 PM",
+    "Duration",
+    "45 minutes",
+    "Time zone",
+    "Africa/Mogadishu (UTC+3)",
+    "Meeting link (optional)",
+    "Paste a meeting link",
+    "You can add a link later.",
+    "Cancel",
+    "Schedule session"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

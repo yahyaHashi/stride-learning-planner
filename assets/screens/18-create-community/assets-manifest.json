@@ -1,0 +1,59 @@
+{
+  "number": 18,
+  "id": "18-create-community",
+  "title": "Create a community",
+  "heading": "Start something together.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/arrow-left.svg",
+    "icons/chevron-down.svg",
+    "icons/award.svg",
+    "icons/arrow-right.svg",
+    "icons/message-circle.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/radio-selected.svg",
+    "ui/radio-empty.svg"
+  ],
+  "images": [
+    {
+      "file": "sparks-learning-together.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 726446,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "production-reference-illustration",
+      "left": 1037,
+      "top": 118,
+      "width": 465,
+      "height": 270,
+      "fidelity": "Reviewed original illustration region containing no UI text or controls."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "desktop-app-shell"
+}

@@ -1,0 +1,24 @@
+{
+  "screen": "35-community-access",
+  "title": "Community access and invitations",
+  "heading": "Community settings",
+  "labels": [
+    "Community / Manage",
+    "Back to community",
+    "Details",
+    "Access",
+    "Invitation link",
+    "Our Data Learning Journey",
+    "Invite people you want to learn with.",
+    "stride.example/invite/data-circle",
+    "Copy link",
+    "Email invitations",
+    "Invite by email",
+    "No email invitations sent",
+    "Membership",
+    "Invitation-based",
+    "People need your invitation link to join this group."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

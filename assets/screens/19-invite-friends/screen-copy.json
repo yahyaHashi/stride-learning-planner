@@ -1,0 +1,30 @@
+{
+  "screen": "19-invite-friends",
+  "title": "Invite friends",
+  "heading": "Bring your friends along.",
+  "labels": [
+    "Community / Invite friends",
+    "Back to Community",
+    "Your community’s ready. Start learning together.",
+    "Our Data Learning Journey",
+    "Data Science",
+    "Professional certificate",
+    "Share an invite link",
+    "Copy the link and share it with your friends.",
+    "stride.example/invite/data-circle",
+    "Copy link",
+    "Invite by email",
+    "Add one or more email addresses.",
+    "Enter email addresses separated by commas",
+    "Send invitations",
+    "No invitations sent yet.",
+    "Go to community",
+    "I’ll invite friends later",
+    "Better with curious minds.",
+    "Ask questions, share ideas, and learn side by side.",
+    "Invite at your own pace.",
+    "You can invite more friends from your community anytime."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

@@ -1,0 +1,26 @@
+{
+  "screen": "28-resource-details",
+  "title": "Resource details — Note",
+  "heading": "Our study notes",
+  "labels": [
+    "Community / Resource details",
+    "Back to resources",
+    "Note",
+    "You",
+    "Shared with Our Data Learning Journey",
+    "Edit note",
+    "Our practice routine",
+    "After each lesson, we’ll try one small exercise and write down any questions.",
+    "Questions to revisit",
+    "What did we understand?",
+    "What needs another example?",
+    "What can we practise next?",
+    "Save",
+    "Resource details",
+    "Type",
+    "Added by",
+    "View community"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

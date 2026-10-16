@@ -1,0 +1,55 @@
+{
+  "number": 29,
+  "id": "29-community-study-plan",
+  "title": "Community study plan",
+  "heading": "Our Data Learning Journey",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/arrow-left.svg",
+    "icons/plus.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/milestone-flag.svg"
+  ],
+  "images": [
+    {
+      "file": "sparks-timeline.png",
+      "role": "transparent-illustration",
+      "width": 2172,
+      "height": 724,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 1111165,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "production-reference-illustration",
+      "left": 310,
+      "top": 495,
+      "width": 685,
+      "height": 230,
+      "fidelity": "Reviewed artwork-only source region: two Sparks and timeline. No interface text; original pixels preserved."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "desktop-app-shell"
+}

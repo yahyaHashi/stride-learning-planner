@@ -1,0 +1,38 @@
+{
+  "number": 24,
+  "id": "24-add-resource",
+  "title": "Add resource",
+  "heading": "Add a resource",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/arrow-left.svg",
+    "icons/link.svg",
+    "icons/file-text.svg",
+    "icons/file.svg",
+    "icons/external-link.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg"
+  ],
+  "images": [],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": true,
+  "layout": "desktop-app-shell"
+}

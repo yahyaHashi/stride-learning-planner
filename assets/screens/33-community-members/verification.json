@@ -1,0 +1,25 @@
+{
+  "screen": "33-community-members",
+  "referenceUnchanged": true,
+  "images": [
+    {
+      "file": "spark-invite-door.png",
+      "role": "transparent-illustration",
+      "width": 1774,
+      "height": 887,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 972056,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 500,
+      "top": 600,
+      "width": 740,
+      "height": 255,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "svgCount": 12
+}

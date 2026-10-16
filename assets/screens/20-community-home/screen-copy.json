@@ -1,0 +1,33 @@
+{
+  "screen": "20-community-home",
+  "title": "Community home",
+  "heading": "Our Data Learning Journey",
+  "labels": [
+    "Community / Our Data Learning Journey",
+    "Back to Community",
+    "Data Science",
+    "Professional certificate",
+    "Invite friends",
+    "Manage",
+    "Discussions",
+    "Resources",
+    "Study plan",
+    "Members (1)",
+    "Ask a question or share an idea...",
+    "Question",
+    "Discussion",
+    "No discussions yet.",
+    "Use the box above to begin.",
+    "Learning goal",
+    "Learn and practise data skills together.",
+    "View learning details",
+    "Group sessions",
+    "Nothing scheduled yet.",
+    "Plan a group session",
+    "Community owner",
+    "You",
+    "Owner"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}
