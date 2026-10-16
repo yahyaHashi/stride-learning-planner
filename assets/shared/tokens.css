@@ -1,0 +1,16 @@
+:root {
+  --stride-orange:#ff6427;
+  --stride-navy:#080d39;
+  --stride-muted:#7775ad;
+  --stride-peach:#fff2e7;
+  --stride-lilac:#f1edff;
+  --stride-border:#d8d5ee;
+  --stride-white:#fff;
+  --stride-heading-font:Georgia,'Times New Roman',serif;
+  --stride-ui-font:Arial,Helvetica,sans-serif;
+  --stride-sidebar-width:267px;
+  --stride-auth-split:57%;
+  --stride-radius:12px;
+  --stride-icon-stroke:1.8;
+}
+/* Reference-derived starting values, not original Figma tokens. Heading/body fonts are close system substitutes; no original font files were supplied. */

@@ -1,0 +1,2404 @@
+{
+  "version": 1,
+  "screens": [
+    {
+      "number": 1,
+      "id": "01-sign-up",
+      "title": "Sign up",
+      "heading": "Start your learning journey.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/eye.svg",
+        "icons/eye-off.svg"
+      ],
+      "ui": [
+        "ui/caption-underline.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-reading.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 933439,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 870,
+          "top": 150,
+          "width": 660,
+          "height": 580,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 2,
+      "id": "02-log-in",
+      "title": "Log in",
+      "heading": "Welcome back.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/eye.svg",
+        "icons/eye-off.svg"
+      ],
+      "ui": [
+        "ui/caption-underline.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-waving.png",
+          "role": "transparent-illustration",
+          "width": 1374,
+          "height": 1145,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 910782,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 900,
+          "top": 155,
+          "width": 620,
+          "height": 540,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 3,
+      "id": "03-onboarding-interests",
+      "title": "Learning interests",
+      "heading": "What would you like to learn?",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/technology.svg",
+        "icons/design.svg",
+        "icons/business.svg",
+        "icons/languages.svg",
+        "icons/science.svg",
+        "icons/personal-growth.svg",
+        "icons/selected-indicator.svg",
+        "icons/selection-empty.svg"
+      ],
+      "ui": [
+        "ui/caption-underline.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-curiosity.png",
+          "role": "transparent-illustration",
+          "width": 1374,
+          "height": 1145,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 977161,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 910,
+          "top": 140,
+          "width": 620,
+          "height": 620,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 4,
+      "id": "04-onboarding-goal",
+      "title": "Learning goal",
+      "heading": "What\u2019s your learning goal?",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/chart-no-axes-column-increasing.svg",
+        "icons/book-open.svg",
+        "icons/business.svg",
+        "icons/search.svg"
+      ],
+      "ui": [
+        "ui/radio-selected.svg",
+        "ui/radio-empty.svg",
+        "ui/caption-underline.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-goal.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1041859,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 905,
+          "top": 175,
+          "width": 625,
+          "height": 550,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 5,
+      "id": "05-onboarding-study-time",
+      "title": "Study time",
+      "heading": "Make time for learning",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/clock.svg"
+      ],
+      "ui": [
+        "ui/radio-selected.svg",
+        "ui/radio-empty.svg",
+        "ui/caption-underline.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-study-clock.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 748467,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 910,
+          "top": 185,
+          "width": 620,
+          "height": 510,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 6,
+      "id": "06-onboarding-first-course",
+      "title": "First course",
+      "heading": "Add your first course",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/chevron-down.svg",
+        "icons/external-link.svg"
+      ],
+      "ui": [
+        "ui/caption-underline.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-bookshelf.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 780468,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 905,
+          "top": 175,
+          "width": 625,
+          "height": 475,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 7,
+      "id": "07-new-user-dashboard",
+      "title": "New learner dashboard",
+      "heading": "Welcome to Stride.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/sparkles.svg",
+        "icons/flame.svg",
+        "icons/external-link.svg",
+        "icons/arrow-right.svg",
+        "icons/palette.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg",
+        "ui/level-badge.svg",
+        "ui/daily-goal-ring.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-dashboard.png",
+          "role": "transparent-illustration",
+          "width": 1774,
+          "height": 887,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1010216,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1010,
+          "top": 95,
+          "width": 490,
+          "height": 255,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 8,
+      "id": "08-my-courses",
+      "title": "My Courses",
+      "heading": "My Courses",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/search.svg",
+        "icons/chevron-down.svg",
+        "icons/ellipsis.svg",
+        "icons/external-link.svg",
+        "icons/arrow-right.svg",
+        "icons/pencil.svg",
+        "icons/plus.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-book.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1010575,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1230,
+          "top": 610,
+          "width": 265,
+          "height": 210,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 9,
+      "id": "09-course-details",
+      "title": "Course details",
+      "heading": "Introduction to Python",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/pencil.svg",
+        "icons/external-link.svg",
+        "icons/chart-no-axes-column-increasing.svg",
+        "icons/clock.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg",
+        "ui/book-state.svg",
+        "ui/calendar-state.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-book.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1010575,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1330,
+          "top": 818,
+          "width": 175,
+          "height": 155,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 10,
+      "id": "10-study-session",
+      "title": "Study session \u2014 ready",
+      "heading": "Time to focus.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/external-link.svg",
+        "icons/play.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg",
+        "ui/timer-ready.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-book.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1010575,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1130,
+          "top": 680,
+          "width": 295,
+          "height": 200,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 11,
+      "id": "11-active-study-session",
+      "title": "Active study session",
+      "heading": "You\u2019re in your learning zone.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/external-link.svg",
+        "icons/pencil.svg",
+        "icons/pause.svg",
+        "icons/square.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg",
+        "ui/timer-active.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-reading-open.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1004422,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1150,
+          "top": 665,
+          "width": 285,
+          "height": 215,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 12,
+      "id": "12-session-summary",
+      "title": "Session summary",
+      "heading": "A moment for your learning.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/external-link.svg",
+        "icons/clock.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-session-finished.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 937816,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1180,
+          "top": 110,
+          "width": 295,
+          "height": 205,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 13,
+      "id": "13-planner",
+      "title": "Planner",
+      "heading": "Make room for learning.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/plus.svg",
+        "icons/chevron-left.svg",
+        "icons/chevron-right.svg",
+        "icons/chevron-down.svg",
+        "icons/calendar.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/clock-state.svg",
+        "ui/calendar-state.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-calendar.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 938087,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1135,
+          "top": 680,
+          "width": 335,
+          "height": 205,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 14,
+      "id": "14-plan-a-session",
+      "title": "Plan a session",
+      "heading": "Plan your next session.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/chevron-down.svg",
+        "icons/clock.svg",
+        "icons/hourglass.svg",
+        "icons/notebook-pen.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-calendar.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 938087,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1150,
+          "top": 690,
+          "width": 300,
+          "height": 197,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 15,
+      "id": "15-planner-scheduled",
+      "title": "Planner with scheduled session",
+      "heading": "Make room for learning.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/plus.svg",
+        "icons/chevron-left.svg",
+        "icons/chevron-right.svg",
+        "icons/chevron-down.svg",
+        "icons/circle-check.svg",
+        "icons/x.svg",
+        "icons/clock.svg",
+        "icons/hourglass.svg",
+        "icons/notebook-pen.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-calendar.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 938087,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1180,
+          "top": 720,
+          "width": 265,
+          "height": 180,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 16,
+      "id": "16-planned-session-details",
+      "title": "Planned session details",
+      "heading": "Your next learning session.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/clock.svg",
+        "icons/hourglass.svg",
+        "icons/notebook-pen.svg",
+        "icons/repeat.svg",
+        "icons/pencil.svg",
+        "icons/external-link.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/code-course-thumbnail.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-calendar.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 938087,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1100,
+          "top": 315,
+          "width": 390,
+          "height": 265,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 17,
+      "id": "17-community",
+      "title": "Community discovery",
+      "heading": "Learn together. Go further.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/plus.svg",
+        "icons/search.svg",
+        "icons/chevron-down.svg",
+        "icons/code-xml.svg",
+        "icons/chart-no-axes-column-increasing.svg",
+        "icons/business.svg",
+        "icons/arrow-right.svg",
+        "icons/message-circle-question-mark.svg",
+        "icons/message-circle.svg",
+        "icons/link.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-book.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1010575,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1170,
+          "top": 100,
+          "width": 330,
+          "height": 203,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 18,
+      "id": "18-create-community",
+      "title": "Create a community",
+      "heading": "Start something together.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/chevron-down.svg",
+        "icons/award.svg",
+        "icons/arrow-right.svg",
+        "icons/message-circle.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/radio-selected.svg",
+        "ui/radio-empty.svg"
+      ],
+      "images": [
+        {
+          "file": "sparks-learning-together.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 726446,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1037,
+          "top": 118,
+          "width": 465,
+          "height": 270,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 19,
+      "id": "19-invite-friends",
+      "title": "Invite friends",
+      "heading": "Bring your friends along.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/award.svg",
+        "icons/copy.svg",
+        "icons/arrow-right.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [
+        {
+          "file": "sparks-learning-together.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 726446,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1030,
+          "top": 140,
+          "width": 477,
+          "height": 306,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 20,
+      "id": "20-community-home",
+      "title": "Community home",
+      "heading": "Our Data Learning Journey",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/award.svg",
+        "icons/user-round-plus.svg",
+        "icons/arrow-right.svg",
+        "icons/message-circle-question-mark.svg",
+        "icons/message-circle.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/discussion-state.svg"
+      ],
+      "images": [
+        {
+          "file": "sparks-discussing.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1121389,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 920,
+          "top": 122,
+          "width": 335,
+          "height": 208,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 21,
+      "id": "21-create-post",
+      "title": "Create a post",
+      "heading": "Create a post",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/bold.svg",
+        "icons/italic.svg",
+        "icons/list.svg",
+        "icons/link.svg",
+        "icons/clipboard-list.svg",
+        "icons/lightbulb.svg",
+        "icons/globe.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/radio-selected.svg",
+        "ui/radio-empty.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-question-board.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 894324,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "production-reference-illustration",
+          "left": 1050,
+          "top": 605,
+          "width": 445,
+          "height": 290,
+          "fidelity": "Reviewed original artwork-only region; excludes all editable app text and controls."
+        },
+        {
+          "file": "drafting-panel-original.png",
+          "role": "production-reference-illustration",
+          "left": 1041,
+          "top": 575,
+          "width": 466,
+          "height": 410,
+          "fidelity": "Reviewed complete artwork-only panel; no editable text or controls."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 22,
+      "id": "22-post-details-replies",
+      "title": "Post details and replies",
+      "heading": "How should we practise after each lesson?",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/ellipsis.svg",
+        "icons/bookmark.svg",
+        "icons/message-circle.svg",
+        "icons/chevron-down.svg",
+        "icons/bold.svg",
+        "icons/italic.svg",
+        "icons/list.svg",
+        "icons/link.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 23,
+      "id": "23-community-resources",
+      "title": "Community resources",
+      "heading": "Resources",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/plus.svg",
+        "icons/search.svg",
+        "icons/chevron-down.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-resources.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 991186,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "production-reference-illustration",
+          "left": 680,
+          "top": 550,
+          "width": 435,
+          "height": 255,
+          "fidelity": "Reviewed artwork-only source region; no interface text. Original pixels and background preserved."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 24,
+      "id": "24-add-resource",
+      "title": "Add resource",
+      "heading": "Add a resource",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/link.svg",
+        "icons/file-text.svg",
+        "icons/file.svg",
+        "icons/external-link.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 25,
+      "id": "25-resources-populated",
+      "title": "Resources \u2014 populated",
+      "heading": "Resources",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/plus.svg",
+        "icons/search.svg",
+        "icons/chevron-down.svg",
+        "icons/link.svg",
+        "icons/file-text.svg",
+        "icons/file.svg",
+        "icons/external-link.svg",
+        "icons/ellipsis.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 26,
+      "id": "26-add-note",
+      "title": "Add resource \u2014 Note",
+      "heading": "Add a resource",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/link.svg",
+        "icons/file-text.svg",
+        "icons/file.svg",
+        "icons/external-link.svg",
+        "icons/bold.svg",
+        "icons/italic.svg",
+        "icons/list.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 27,
+      "id": "27-add-file",
+      "title": "Add resource \u2014 File",
+      "heading": "Add a resource",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/link.svg",
+        "icons/file-text.svg",
+        "icons/file.svg",
+        "icons/upload.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 28,
+      "id": "28-resource-details",
+      "title": "Resource details \u2014 Note",
+      "heading": "Our study notes",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/pencil.svg",
+        "icons/ellipsis.svg",
+        "icons/file-text.svg",
+        "icons/bookmark.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 29,
+      "id": "29-community-study-plan",
+      "title": "Community study plan",
+      "heading": "Our Data Learning Journey",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/plus.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/milestone-flag.svg"
+      ],
+      "images": [
+        {
+          "file": "sparks-timeline.png",
+          "role": "transparent-illustration",
+          "width": 2172,
+          "height": 724,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1111165,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 310,
+          "top": 495,
+          "width": 685,
+          "height": 230,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 30,
+      "id": "30-plan-group-session",
+      "title": "Plan a group session",
+      "heading": "Plan a group session",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/chevron-down.svg",
+        "icons/clock.svg",
+        "icons/globe.svg",
+        "icons/link.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 31,
+      "id": "31-group-session-details",
+      "title": "Group session details",
+      "heading": "Python practice together",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/pencil.svg",
+        "icons/clock.svg",
+        "icons/globe.svg",
+        "icons/link.svg",
+        "icons/file.svg",
+        "icons/user-round-plus.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 32,
+      "id": "32-add-shared-milestone",
+      "title": "Add a shared milestone",
+      "heading": "Add a shared milestone",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/chevron-down.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 33,
+      "id": "33-community-members",
+      "title": "Community members",
+      "heading": "Members",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/search.svg",
+        "icons/user-round-plus.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-invite-door.png",
+          "role": "transparent-illustration",
+          "width": 1774,
+          "height": 887,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 972056,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 500,
+          "top": 600,
+          "width": 740,
+          "height": 255,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 34,
+      "id": "34-community-settings",
+      "title": "Community settings",
+      "heading": "Community settings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/chevron-down.svg",
+        "icons/link.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 35,
+      "id": "35-community-access",
+      "title": "Community access and invitations",
+      "heading": "Community settings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/copy.svg",
+        "icons/mail.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 36,
+      "id": "36-field-circle-preview",
+      "title": "Field circle preview",
+      "heading": "Somali Computer Science Circle",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/message-circle.svg",
+        "icons/file-text.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 37,
+      "id": "37-rankings",
+      "title": "Rankings \u2014 this week",
+      "heading": "Rankings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/chevron-down.svg",
+        "icons/info.svg",
+        "icons/chevron-right.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/rank-medal-1.svg",
+        "ui/rank-medal-2.svg",
+        "ui/rank-medal-3.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-trophy.png",
+          "role": "transparent-illustration",
+          "width": 1774,
+          "height": 887,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 995542,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1100,
+          "top": 83,
+          "width": 380,
+          "height": 200,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 38,
+      "id": "38-rankings-all-time",
+      "title": "Rankings \u2014 all time",
+      "heading": "Rankings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/chevron-down.svg",
+        "icons/info.svg",
+        "icons/chevron-right.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/rank-medal-1.svg",
+        "ui/rank-medal-2.svg",
+        "ui/rank-medal-3.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 39,
+      "id": "39-circle-rankings",
+      "title": "Circle Rankings \u2014 initial state",
+      "heading": "Rankings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/chevron-down.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/people-state.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 40,
+      "id": "40-your-profile",
+      "title": "Your profile \u2014 initial state",
+      "heading": "Your profile",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/pencil.svg",
+        "icons/chart-no-axes-column-increasing.svg",
+        "icons/zap.svg",
+        "icons/flame.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [
+        {
+          "file": "spark-seedling.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 1125416,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 1140,
+          "top": 648,
+          "width": 270,
+          "height": 207,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 41,
+      "id": "41-edit-profile",
+      "title": "Edit profile",
+      "heading": "Edit profile",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/upload.svg",
+        "icons/selected-indicator.svg",
+        "icons/selection-empty.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 42,
+      "id": "42-learning-preferences",
+      "title": "Settings \u2014 Learning preferences",
+      "heading": "Settings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/chevron-down.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/radio-selected.svg",
+        "ui/radio-empty.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 43,
+      "id": "43-notification-settings",
+      "title": "Settings \u2014 Notifications",
+      "heading": "Settings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/toggle-on.svg",
+        "ui/toggle-off.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 44,
+      "id": "44-account-settings",
+      "title": "Settings \u2014 Account",
+      "heading": "Settings",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-right.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 45,
+      "id": "45-change-password",
+      "title": "Change password",
+      "heading": "Change password",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/eye.svg",
+        "icons/eye-off.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/lock-key-decoration.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 46,
+      "id": "46-notifications-inbox",
+      "title": "Notifications inbox",
+      "heading": "Notifications",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg",
+        "ui/inbox-state.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 47,
+      "id": "47-help",
+      "title": "Help",
+      "heading": "Help",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/house.svg",
+        "icons/book-open.svg",
+        "icons/calendar-days.svg",
+        "icons/users.svg",
+        "icons/trophy.svg",
+        "icons/settings.svg",
+        "icons/bell.svg",
+        "icons/arrow-left.svg",
+        "icons/chevron-up.svg",
+        "icons/chevron-down.svg"
+      ],
+      "ui": [
+        "ui/avatar-placeholder.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "desktop-app-shell"
+    },
+    {
+      "number": 48,
+      "id": "48-forgot-password",
+      "title": "Forgot password",
+      "heading": "Forgot your password?",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/chevron-left.svg"
+      ],
+      "ui": [],
+      "images": [
+        {
+          "file": "spark-mailbox.png",
+          "role": "transparent-illustration",
+          "width": 1536,
+          "height": 1024,
+          "hasAlpha": true,
+          "fullyTransparentPixels": 980270,
+          "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+        },
+        {
+          "file": "illustration-source-crop.png",
+          "role": "original-reference-region",
+          "left": 865,
+          "top": 240,
+          "width": 660,
+          "height": 535,
+          "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+        }
+      ],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": false,
+      "layout": "split-auth"
+    },
+    {
+      "number": 49,
+      "id": "49-check-email",
+      "title": "Recovery \u2014 Check email",
+      "heading": "Check your email.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [],
+      "ui": [
+        "ui/email-state.svg",
+        "ui/top-peach-accent.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "centered-auth"
+    },
+    {
+      "number": 50,
+      "id": "50-reset-password",
+      "title": "Reset password",
+      "heading": "Set a new password",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [
+        "icons/eye.svg",
+        "icons/eye-off.svg"
+      ],
+      "ui": [
+        "ui/key-state.svg",
+        "ui/top-peach-accent.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "centered-auth"
+    },
+    {
+      "number": 51,
+      "id": "51-password-updated",
+      "title": "Password updated",
+      "heading": "Password updated.",
+      "reference": "reference.png",
+      "referenceWidth": 1536,
+      "referenceHeight": 1024,
+      "logo": "stride-logo.svg",
+      "icons": [],
+      "ui": [
+        "ui/success-state.svg",
+        "ui/top-peach-accent.svg"
+      ],
+      "images": [],
+      "copy": "screen-copy.json",
+      "brief": "screen-brief.md",
+      "fidelity": {
+        "logo": "Previously delivered native vector reconstruction",
+        "icons": "Lucide outline equivalents or native reference-based vectors",
+        "sourceReference": "Unchanged original full screen PNG",
+        "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+      },
+      "noMascot": true,
+      "layout": "centered-auth"
+    }
+  ],
+  "screenCount": 51,
+  "generatedIllustrations": [
+    "spark-book.png",
+    "spark-bookshelf.png",
+    "spark-calendar.png",
+    "spark-dashboard.png",
+    "spark-goal.png",
+    "spark-invite-door.png",
+    "spark-mailbox.png",
+    "spark-question-board.png",
+    "spark-reading-open.png",
+    "spark-resources.png",
+    "spark-seedling.png",
+    "spark-session-finished.png",
+    "spark-study-clock.png",
+    "spark-trophy.png",
+    "sparks-discussing.png",
+    "sparks-learning-together.png",
+    "sparks-timeline.png"
+  ],
+  "fidelity": "References and source crops retain original pixels. Transparent art and vectors are faithful recreations, not original design-layer exports."
+}

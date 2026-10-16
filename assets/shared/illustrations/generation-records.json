@@ -1,0 +1,121 @@
+[
+  {
+    "screen": "04-onboarding-goal",
+    "file": "spark-goal.png",
+    "prompt": "Use case: background-extraction.\nInput image: edit target, existing Stride screen 04-onboarding-goal.\nProduce a separate transparent PNG asset of ONLY the illustration: Spark wearing a lilac backpack stepping across all three lilac stepping stones, holding the lilac flag; include both plants and orange rays. Preserve purposeful smile and gaze.\nMatch the source character identity, original five-point orange clay star anatomy, pose, facial expression, proportions, object positions, soft materials and colors as closely as possible. Include complete objects and accent strokes without clipping. Exclude all page text, captions, underlines, logo, cards, buttons, borders and surrounding interface. Remove page background to actual transparent alpha; preserve gentle local contact shadows. Large clean cutout, centered with modest transparent padding, suitable for implementation in the identical design. No new items, no redesign, no watermark.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-76f677bb-ac65-499c-bc61-91384c9f3415.png"
+  },
+  {
+    "screen": "05-onboarding-study-time",
+    "file": "spark-study-clock.png",
+    "prompt": "Use case: background-extraction.\nInput image: edit target, existing Stride screen 05-onboarding-study-time.\nProduce a separate transparent PNG asset of ONLY the illustration: Spark seated in lilac beanbag reading an open lilac book next to the large lilac clock and two stacked books; preserve gaze, smile, clock hands and orange rays.\nMatch the source character identity, original five-point orange clay star anatomy, pose, facial expression, proportions, object positions, soft materials and colors as closely as possible. Include complete objects and accent strokes without clipping. Exclude all page text, captions, underlines, logo, cards, buttons, borders and surrounding interface. Remove page background to actual transparent alpha; preserve gentle local contact shadows. Large clean cutout, centered with modest transparent padding, suitable for implementation in the identical design. No new items, no redesign, no watermark.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-dfc3a3a7-7116-45e2-86e1-bf9415de3e78.png"
+  },
+  {
+    "screen": "06-onboarding-first-course",
+    "file": "spark-bookshelf.png",
+    "prompt": "Use case: background-extraction.\nInput image: edit target, existing Stride screen 06-onboarding-first-course.\nProduce a separate transparent PNG asset of ONLY the illustration: Spark holding a closed lilac notebook and reaching for book on the small lilac bookshelf, include all shelf books and potted green plant and orange rays.\nMatch the source character identity, original five-point orange clay star anatomy, pose, facial expression, proportions, object positions, soft materials and colors as closely as possible. Include complete objects and accent strokes without clipping. Exclude all page text, captions, underlines, logo, cards, buttons, borders and surrounding interface. Remove page background to actual transparent alpha; preserve gentle local contact shadows. Large clean cutout, centered with modest transparent padding, suitable for implementation in the identical design. No new items, no redesign, no watermark.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-85ad6514-355d-4a1d-a5e7-30c601d53007.png"
+  },
+  {
+    "screen": "08-my-courses",
+    "file": "spark-book.png",
+    "prompt": "Use case: background-extraction.\nInput image: edit target, existing Stride screen 08-my-courses.\nProduce a separate transparent PNG asset of ONLY the illustration: Small standing Spark holding a closed lilac notebook, one arm raised happily, round navy glasses, open smiling mouth, and orange rays.\nMatch the source character identity, original five-point orange clay star anatomy, pose, facial expression, proportions, object positions, soft materials and colors as closely as possible. Include complete objects and accent strokes without clipping. Exclude all page text, captions, underlines, logo, cards, buttons, borders and surrounding interface. Remove page background to actual transparent alpha; preserve gentle local contact shadows. Large clean cutout, centered with modest transparent padding, suitable for implementation in the identical design. No new items, no redesign, no watermark.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-771d7ce7-482d-4825-a7b7-562c324f2493.png"
+  },
+  {
+    "screen": "12-session-summary",
+    "file": "spark-session-finished.png",
+    "prompt": "Use case: background-extraction.\nInput image: edit target, existing Stride screen 12-session-summary.\nProduce a separate transparent PNG asset of ONLY the illustration: Small joyful Spark with both arms extended, eyes smiling closed behind round navy glasses, open smile. No props.\nMatch the source character identity, original five-point orange clay star anatomy, pose, facial expression, proportions, object positions, soft materials and colors as closely as possible. Include complete objects and accent strokes without clipping. Exclude all page text, captions, underlines, logo, cards, buttons, borders and surrounding interface. Remove page background to actual transparent alpha; preserve gentle local contact shadows. Large clean cutout, centered with modest transparent padding, suitable for implementation in the identical design. No new items, no redesign, no watermark.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-f6e5280b-0ec7-4ece-84e0-c461c5cba01f.png"
+  },
+  {
+    "screen": "07-new-user-dashboard",
+    "file": "spark-dashboard.png",
+    "prompt": "Use case: background-extraction.\nInput image is existing Stride screen 07-new-user-dashboard, edit target.\nExtract only its clay illustration as a large separate transparent PNG asset: Joyful standing Spark holding lilac notebook with one arm raised, small separate lilac bookshelf to the right with books and potted plant between mascot and shelf; preserve exact relative placement and orange rays.\nPreserve source identity, orange five-point STAR anatomy, pose, faces, colors, style, objects, glasses, silhouettes and composition as closely as possible. Complete objects, no clipping. Actual transparent alpha background with gentle local shadows; exclude all captions, slogans, interface text, logos, buttons, panels, borders and underlines. Do not redesign or add props. Center the isolated illustration with modest transparent padding.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-206a59db-e0cc-4f9d-8e34-1b98efe4a023.png"
+  },
+  {
+    "screen": "11-active-study-session",
+    "file": "spark-reading-open.png",
+    "prompt": "Use case: background-extraction.\nInput image is existing Stride screen 11-active-study-session, edit target.\nExtract only its clay illustration as a large separate transparent PNG asset: Spark seated comfortably reading an open lilac book held in both hands; navy glasses, focused friendly open eyes and smile. No beanbag, clock or stacked books.\nPreserve source identity, orange five-point STAR anatomy, pose, faces, colors, style, objects, glasses, silhouettes and composition as closely as possible. Complete objects, no clipping. Actual transparent alpha background with gentle local shadows; exclude all captions, slogans, interface text, logos, buttons, panels, borders and underlines. Do not redesign or add props. Center the isolated illustration with modest transparent padding.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-1d37b051-7fe4-41a6-9a8d-30de6f39787f.png"
+  },
+  {
+    "screen": "13-planner",
+    "file": "spark-calendar.png",
+    "prompt": "Use case: background-extraction.\nInput image is existing Stride screen 13-planner, edit target.\nExtract only its clay illustration as a large separate transparent PNG asset: Spark with smiling closed eyes, open happy mouth, navy glasses, holding a lilac spiral calendar showing a blank grid and orange accent rays.\nPreserve source identity, orange five-point STAR anatomy, pose, faces, colors, style, objects, glasses, silhouettes and composition as closely as possible. Complete objects, no clipping. Actual transparent alpha background with gentle local shadows; exclude all captions, slogans, interface text, logos, buttons, panels, borders and underlines. Do not redesign or add props. Center the isolated illustration with modest transparent padding.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-91e83d69-a4cf-46ed-9162-9c0c2cf98921.png"
+  },
+  {
+    "screen": "18-create-community",
+    "file": "sparks-learning-together.png",
+    "prompt": "Use case: background-extraction.\nInput image is existing Stride screen 18-create-community, edit target.\nExtract only its clay illustration as a large separate transparent PNG asset: The three Spark stars learning together, navy glasses, include both lilac laptops with chart displays, complete open book, and two stacked books; match poses, expression and arrangement exactly.\nPreserve source identity, orange five-point STAR anatomy, pose, faces, colors, style, objects, glasses, silhouettes and composition as closely as possible. Complete objects, no clipping. Actual transparent alpha background with gentle local shadows; exclude all captions, slogans, interface text, logos, buttons, panels, borders and underlines. Do not redesign or add props. Center the isolated illustration with modest transparent padding.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-5c87d35a-8904-48f9-adf2-08e97dc75869.png"
+  },
+  {
+    "screen": "20-community-home",
+    "file": "sparks-discussing.png",
+    "prompt": "Use case: background-extraction.\nInput image: existing Stride screen 20-community-home, edit target.\nCreate a separate transparent PNG of ONLY the scene: Two small orange Spark stars talking: left gesturing with one raised finger and open happy mouth, right thoughtful hand at mouth, lilac question-mark speech bubble over left and peach lightbulb bubble over right, orange rays. Preserve both bubbles with their simple symbols.\nPreserve source orange five-point clay STAR identities, navy round glasses, eyes, expressions, original poses, objects and exact scene arrangement as closely as possible. Every object complete, no clipping. Exclude all page text, captions, buttons, logo, sidebar, cards and borders. No new elements. Actual transparent alpha background, preserve only subtle local contact shadows. Center cutout with modest transparent padding. This is an implementation asset extraction, not a redesign.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-ea85dc4d-122a-4069-942d-ff374a1e820f.png"
+  },
+  {
+    "screen": "21-create-post",
+    "file": "spark-question-board.png",
+    "prompt": "Use case: background-extraction.\nInput image: existing Stride screen 21-create-post, edit target.\nCreate a separate transparent PNG of ONLY the scene: Spark holding a large yellow pencil beside the peach wooden easel board with lilac pinned question card and two smaller note cards, including orange pin heads and rays. Preserve all symbols on board.\nPreserve source orange five-point clay STAR identities, navy round glasses, eyes, expressions, original poses, objects and exact scene arrangement as closely as possible. Every object complete, no clipping. Exclude all page text, captions, buttons, logo, sidebar, cards and borders. No new elements. Actual transparent alpha background, preserve only subtle local contact shadows. Center cutout with modest transparent padding. This is an implementation asset extraction, not a redesign.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-ad3991db-043a-4da2-ac7b-47ab60088161.png"
+  },
+  {
+    "screen": "23-community-resources",
+    "file": "spark-resources.png",
+    "prompt": "Use case: background-extraction.\nInput image: existing Stride screen 23-community-resources, edit target.\nCreate a separate transparent PNG of ONLY the scene: Spark sorting a three-slot lilac organizer tray with three upright cards showing an orange link symbol, lilac document symbol and orange note lines, plus orange rays.\nPreserve source orange five-point clay STAR identities, navy round glasses, eyes, expressions, original poses, objects and exact scene arrangement as closely as possible. Every object complete, no clipping. Exclude all page text, captions, buttons, logo, sidebar, cards and borders. No new elements. Actual transparent alpha background, preserve only subtle local contact shadows. Center cutout with modest transparent padding. This is an implementation asset extraction, not a redesign.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-6495d940-4768-4da1-b06f-c7ddbf2e0fd5.png"
+  },
+  {
+    "screen": "29-community-study-plan",
+    "file": "sparks-timeline.png",
+    "prompt": "Use case: background-extraction.\nInput image: existing Stride screen 29-community-study-plan, edit target.\nCreate a separate transparent PNG of ONLY the scene: Two Spark stars arranging lilac task cards along a thin lilac horizontal timeline with four circular nodes. Preserve both characters, all three cards, line, nodes and orange rays; wide scene.\nPreserve source orange five-point clay STAR identities, navy round glasses, eyes, expressions, original poses, objects and exact scene arrangement as closely as possible. Every object complete, no clipping. Exclude all page text, captions, buttons, logo, sidebar, cards and borders. No new elements. Actual transparent alpha background, preserve only subtle local contact shadows. Center cutout with modest transparent padding. This is an implementation asset extraction, not a redesign.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-2df620e2-c3e9-4f49-bb86-8902ded0394b.png"
+  },
+  {
+    "screen": "33-community-members",
+    "file": "spark-invite-door.png",
+    "prompt": "Use case: background-extraction.\nInput is original Stride screen 33-community-members, edit target.\nProduce ONLY this illustration as a separate large transparent PNG: Spark opening a complete lilac doorway with warm peach light, three floating lilac circular generic avatar tokens to the right, plus orange rays. Keep entire scene and avatar tokens; preserve original arrangement.\nPreserve original five-point orange clay STAR identity, round navy glasses, source facial expression, pose, object silhouettes, original texture, soft lighting, colors and relative layout as closely as possible. Complete all elements and edges. Exclude surrounding UI, captions, all page text, logo, controls and borders. Actual transparent background alpha, gentle local shadows only; no new items, watermark, redesign or clipping. Modest transparent padding around centered complete scene.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-0d805123-c00d-4b93-a00a-09308b795692.png"
+  },
+  {
+    "screen": "37-rankings",
+    "file": "spark-trophy.png",
+    "prompt": "Use case: background-extraction.\nInput is original Stride screen 37-rankings, edit target.\nProduce ONLY this illustration as a separate large transparent PNG: Small Spark holding an orange triangular pennant on a dark pole beside a gold trophy with handles and embossed star on cup, include orange rays. Preserve joyful expression, navy glasses and proportions.\nPreserve original five-point orange clay STAR identity, round navy glasses, source facial expression, pose, object silhouettes, original texture, soft lighting, colors and relative layout as closely as possible. Complete all elements and edges. Exclude surrounding UI, captions, all page text, logo, controls and borders. Actual transparent background alpha, gentle local shadows only; no new items, watermark, redesign or clipping. Modest transparent padding around centered complete scene.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-65ce4549-265a-474b-8c33-f18d9573beb0.png"
+  },
+  {
+    "screen": "40-your-profile",
+    "file": "spark-seedling.png",
+    "prompt": "Use case: background-extraction.\nInput is original Stride screen 40-your-profile, edit target.\nProduce ONLY this illustration as a separate large transparent PNG: Small Spark watering a potted green seedling using a lilac watering can, include all blue water droplets, orange terracotta pot, preserve gentle expression and proportions.\nPreserve original five-point orange clay STAR identity, round navy glasses, source facial expression, pose, object silhouettes, original texture, soft lighting, colors and relative layout as closely as possible. Complete all elements and edges. Exclude surrounding UI, captions, all page text, logo, controls and borders. Actual transparent background alpha, gentle local shadows only; no new items, watermark, redesign or clipping. Modest transparent padding around centered complete scene.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-8c5a304d-dc2d-4890-ad1e-b906baef5247.png"
+  },
+  {
+    "screen": "48-forgot-password",
+    "file": "spark-mailbox.png",
+    "prompt": "Use case: background-extraction.\nInput is original Stride screen 48-forgot-password, edit target.\nProduce ONLY this illustration as a separate large transparent PNG: Spark placing a sealed lilac envelope into the open orange mailbox with raised red flag and navy post. Preserve all objects, complete stand, face and pose.\nPreserve original five-point orange clay STAR identity, round navy glasses, source facial expression, pose, object silhouettes, original texture, soft lighting, colors and relative layout as closely as possible. Complete all elements and edges. Exclude surrounding UI, captions, all page text, logo, controls and borders. Actual transparent background alpha, gentle local shadows only; no new items, watermark, redesign or clipping. Modest transparent padding around centered complete scene.",
+    "tool": "built-in ImageGen",
+    "sourceGeneratedFile": "/Users/yahye_hashi/.codex/generated_images/01a11779-a69b-7042-a677-588e6f15e3ad/exec-b3c53a95-f670-4776-9a57-52d57be85f70.png"
+  }
+]
