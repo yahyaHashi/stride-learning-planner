@@ -1,0 +1,294 @@
+{
+  "geometry": {
+    "23-community-resources": {
+      "overflow": false,
+      "boxes": {
+        "main h1": {
+          "x": 328,
+          "y": 140,
+          "width": 1162,
+          "height": 55.609375
+        },
+        ".resource-form-grid": null,
+        ".resource-form": null,
+        ".resource-types": null,
+        ".resource-field": null,
+        ".resource-description": null,
+        ".resource-form footer": null,
+        ".resource-sharing-tip": null,
+        ".resource-library-heading": {
+          "x": 298,
+          "y": 301.609375,
+          "width": 1208,
+          "height": 88.953125
+        },
+        ".resource-search-filters": {
+          "x": 298,
+          "y": 404.5625,
+          "width": 1208,
+          "height": 103
+        },
+        ".resource-library-empty": {
+          "x": 298,
+          "y": 530.5625,
+          "width": 1208,
+          "height": 457
+        },
+        ".resource-list": null,
+        ".resource-detail-grid": null,
+        ".resource-note-card": null
+      }
+    },
+    "24-add-resource": {
+      "overflow": false,
+      "boxes": {
+        "main h1": {
+          "x": 304,
+          "y": 149,
+          "width": 1202,
+          "height": 66.546875
+        },
+        ".resource-form-grid": {
+          "x": 298,
+          "y": 270.34375,
+          "width": 1208,
+          "height": 716
+        },
+        ".resource-form": {
+          "x": 304,
+          "y": 270.34375,
+          "width": 829.578125,
+          "height": 716
+        },
+        ".resource-types": {
+          "x": 331,
+          "y": 297.34375,
+          "width": 775.578125,
+          "height": 148
+        },
+        ".resource-field": {
+          "x": 331,
+          "y": 471.34375,
+          "width": 775.578125,
+          "height": 78
+        },
+        ".resource-description": {
+          "x": 331,
+          "y": 684.34375,
+          "width": 775.578125,
+          "height": 170
+        },
+        ".resource-form footer": {
+          "x": 331,
+          "y": 881.34375,
+          "width": 775.578125,
+          "height": 78
+        },
+        ".resource-sharing-tip": {
+          "x": 1164.578125,
+          "y": 270.34375,
+          "width": 341.421875,
+          "height": 219
+        },
+        ".resource-library-heading": null,
+        ".resource-search-filters": null,
+        ".resource-library-empty": null,
+        ".resource-list": null,
+        ".resource-detail-grid": null,
+        ".resource-note-card": null
+      }
+    },
+    "26-add-note": {
+      "overflow": false,
+      "boxes": {
+        "main h1": {
+          "x": 304,
+          "y": 149,
+          "width": 1202,
+          "height": 66.546875
+        },
+        ".resource-form-grid": {
+          "x": 298,
+          "y": 270.34375,
+          "width": 1208,
+          "height": 735
+        },
+        ".resource-form": {
+          "x": 304,
+          "y": 270.34375,
+          "width": 829.578125,
+          "height": 735
+        },
+        ".resource-types": {
+          "x": 331,
+          "y": 297.34375,
+          "width": 775.578125,
+          "height": 148
+        },
+        ".resource-field": {
+          "x": 331,
+          "y": 467.34375,
+          "width": 775.578125,
+          "height": 78
+        },
+        ".resource-description": {
+          "x": 331,
+          "y": 825.34375,
+          "width": 775.578125,
+          "height": 78
+        },
+        ".resource-form footer": {
+          "x": 331,
+          "y": 920.34375,
+          "width": 775.578125,
+          "height": 74
+        },
+        ".resource-sharing-tip": {
+          "x": 1164.578125,
+          "y": 270.34375,
+          "width": 341.421875,
+          "height": 219
+        },
+        ".resource-library-heading": null,
+        ".resource-search-filters": null,
+        ".resource-library-empty": null,
+        ".resource-list": null,
+        ".resource-detail-grid": null,
+        ".resource-note-card": null
+      }
+    },
+    "27-add-file": {
+      "overflow": false,
+      "boxes": {
+        "main h1": {
+          "x": 304,
+          "y": 149,
+          "width": 1202,
+          "height": 66.546875
+        },
+        ".resource-form-grid": {
+          "x": 298,
+          "y": 270.34375,
+          "width": 1208,
+          "height": 729
+        },
+        ".resource-form": {
+          "x": 304,
+          "y": 270.34375,
+          "width": 829.578125,
+          "height": 729
+        },
+        ".resource-types": {
+          "x": 331,
+          "y": 297.34375,
+          "width": 775.578125,
+          "height": 131
+        },
+        ".resource-field": {
+          "x": 331,
+          "y": 450.34375,
+          "width": 775.578125,
+          "height": 73
+        },
+        ".resource-description": {
+          "x": 331,
+          "y": 748.34375,
+          "width": 775.578125,
+          "height": 141
+        },
+        ".resource-form footer": {
+          "x": 331,
+          "y": 906.34375,
+          "width": 775.578125,
+          "height": 77
+        },
+        ".resource-sharing-tip": {
+          "x": 1164.578125,
+          "y": 270.34375,
+          "width": 341.421875,
+          "height": 219
+        },
+        ".resource-library-heading": null,
+        ".resource-search-filters": null,
+        ".resource-library-empty": null,
+        ".resource-list": null,
+        ".resource-detail-grid": null,
+        ".resource-note-card": null
+      }
+    },
+    "25-resources-populated": {
+      "overflow": false,
+      "boxes": {
+        "main h1": {
+          "x": 304,
+          "y": 139,
+          "width": 1187,
+          "height": 61.796875
+        },
+        ".resource-form-grid": null,
+        ".resource-form": null,
+        ".resource-types": null,
+        ".resource-field": null,
+        ".resource-description": null,
+        ".resource-form footer": null,
+        ".resource-sharing-tip": null,
+        ".resource-library-heading": {
+          "x": 298,
+          "y": 325.796875,
+          "width": 1208,
+          "height": 62.390625
+        },
+        ".resource-search-filters": {
+          "x": 298,
+          "y": 414.1875,
+          "width": 1208,
+          "height": 57
+        },
+        ".resource-library-empty": null,
+        ".resource-list": {
+          "x": 298,
+          "y": 492.1875,
+          "width": 1208,
+          "height": 440
+        },
+        ".resource-detail-grid": null,
+        ".resource-note-card": null
+      }
+    },
+    "28-resource-details": {
+      "overflow": false,
+      "boxes": {
+        "main h1": {
+          "x": 309,
+          "y": 154,
+          "width": 417.390625,
+          "height": 66.546875
+        },
+        ".resource-form-grid": null,
+        ".resource-form": null,
+        ".resource-types": null,
+        ".resource-field": null,
+        ".resource-description": null,
+        ".resource-form footer": null,
+        ".resource-sharing-tip": null,
+        ".resource-library-heading": null,
+        ".resource-search-filters": null,
+        ".resource-library-empty": null,
+        ".resource-list": null,
+        ".resource-detail-grid": {
+          "x": 298,
+          "y": 331.140625,
+          "width": 1208,
+          "height": 588
+        },
+        ".resource-note-card": {
+          "x": 306,
+          "y": 331.140625,
+          "width": 823.296875,
+          "height": 588
+        }
+      }
+    }
+  },
+  "errors": []
+}

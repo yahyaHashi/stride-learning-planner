@@ -1,0 +1,161 @@
+{
+  "geometry": {
+    "33-community-members": {
+      "overflow": false,
+      "boxes": {
+        ".community-members-heading": {
+          "x": 296,
+          "y": 80,
+          "width": 1210,
+          "height": 134
+        },
+        ".group-plan-tabs": {
+          "x": 296,
+          "y": 224,
+          "width": 1210,
+          "height": 53
+        },
+        ".community-members-card": {
+          "x": 296,
+          "y": 296,
+          "width": 1210,
+          "height": 707.6875
+        },
+        ".community-members-search": {
+          "x": 324,
+          "y": 390,
+          "width": 1154,
+          "height": 61
+        },
+        ".community-members-table": {
+          "x": 324,
+          "y": 472,
+          "width": 1154,
+          "height": 139.5
+        },
+        ".community-manage-heading": null,
+        ".community-manage-tabs": null,
+        ".community-settings-form": null,
+        ".community-access-summary": null,
+        ".community-access-link": null,
+        ".community-access-email": null,
+        ".community-access-membership": null,
+        ".field-preview-heading": null,
+        ".field-preview-grid": null
+      }
+    },
+    "34-community-settings": {
+      "overflow": false,
+      "boxes": {
+        ".community-members-heading": null,
+        ".group-plan-tabs": null,
+        ".community-members-card": null,
+        ".community-members-search": null,
+        ".community-members-table": null,
+        ".community-manage-heading": {
+          "x": 296,
+          "y": 118,
+          "width": 1210,
+          "height": 119
+        },
+        ".community-manage-tabs": {
+          "x": 296,
+          "y": 245,
+          "width": 1210,
+          "height": 57.5
+        },
+        ".community-settings-form": {
+          "x": 296,
+          "y": 311.5,
+          "width": 1210,
+          "height": 576.0625
+        },
+        ".community-access-summary": {
+          "x": 296,
+          "y": 910.5625,
+          "width": 1210,
+          "height": 130
+        },
+        ".community-access-link": null,
+        ".community-access-email": null,
+        ".community-access-membership": null,
+        ".field-preview-heading": null,
+        ".field-preview-grid": null
+      }
+    },
+    "35-community-access": {
+      "overflow": false,
+      "boxes": {
+        ".community-members-heading": null,
+        ".group-plan-tabs": null,
+        ".community-members-card": null,
+        ".community-members-search": null,
+        ".community-members-table": null,
+        ".community-manage-heading": {
+          "x": 296,
+          "y": 118,
+          "width": 1210,
+          "height": 119
+        },
+        ".community-manage-tabs": {
+          "x": 296,
+          "y": 245,
+          "width": 1210,
+          "height": 57.5
+        },
+        ".community-settings-form": null,
+        ".community-access-summary": null,
+        ".community-access-link": {
+          "x": 296,
+          "y": 311.5,
+          "width": 1210,
+          "height": 258
+        },
+        ".community-access-email": {
+          "x": 296,
+          "y": 588.5,
+          "width": 1210,
+          "height": 244
+        },
+        ".community-access-membership": {
+          "x": 296,
+          "y": 855.5,
+          "width": 1210,
+          "height": 140
+        },
+        ".field-preview-heading": null,
+        ".field-preview-grid": null
+      }
+    },
+    "36-field-circle-preview": {
+      "overflow": false,
+      "boxes": {
+        ".community-members-heading": null,
+        ".group-plan-tabs": null,
+        ".community-members-card": null,
+        ".community-members-search": null,
+        ".community-members-table": null,
+        ".community-manage-heading": null,
+        ".community-manage-tabs": null,
+        ".community-settings-form": null,
+        ".community-access-summary": null,
+        ".community-access-link": null,
+        ".community-access-email": null,
+        ".community-access-membership": null,
+        ".field-preview-heading": {
+          "x": 296,
+          "y": 161,
+          "width": 1210,
+          "height": 114.625
+        },
+        ".field-preview-grid": {
+          "x": 296,
+          "y": 300.625,
+          "width": 1210,
+          "height": 803.421875
+        }
+      }
+    }
+  },
+  "errors": []
+}

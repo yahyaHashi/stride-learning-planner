@@ -1,0 +1,94 @@
+{
+  "geometry": {
+    "29-community-study-plan": {
+      "overflow": false,
+      "boxes": {
+        ".group-plan-heading": {
+          "x": 296,
+          "y": 117,
+          "width": 1210,
+          "height": 138
+        },
+        ".group-plan-tabs": {
+          "x": 296,
+          "y": 265,
+          "width": 1210,
+          "height": 53
+        },
+        ".group-plan-grid": {
+          "x": 296,
+          "y": 347,
+          "width": 1210,
+          "height": 603
+        },
+        ".group-session-form": null,
+        ".group-details-grid": null,
+        ".group-milestone-form-grid": null
+      }
+    },
+    "30-plan-group-session": {
+      "overflow": false,
+      "boxes": {
+        ".group-plan-heading": {
+          "x": 296,
+          "y": 117,
+          "width": 1210,
+          "height": 153
+        },
+        ".group-plan-tabs": null,
+        ".group-plan-grid": null,
+        ".group-session-form": {
+          "x": 296,
+          "y": 295,
+          "width": 1210,
+          "height": 693
+        },
+        ".group-details-grid": null,
+        ".group-milestone-form-grid": null
+      }
+    },
+    "31-group-session-details": {
+      "overflow": false,
+      "boxes": {
+        ".group-plan-heading": {
+          "x": 296,
+          "y": 117,
+          "width": 1210,
+          "height": 153
+        },
+        ".group-plan-tabs": null,
+        ".group-plan-grid": null,
+        ".group-session-form": null,
+        ".group-details-grid": {
+          "x": 296,
+          "y": 290,
+          "width": 1210,
+          "height": 649.15625
+        },
+        ".group-milestone-form-grid": null
+      }
+    },
+    "32-add-shared-milestone": {
+      "overflow": false,
+      "boxes": {
+        ".group-plan-heading": {
+          "x": 296,
+          "y": 117,
+          "width": 1210,
+          "height": 153
+        },
+        ".group-plan-tabs": null,
+        ".group-plan-grid": null,
+        ".group-session-form": null,
+        ".group-details-grid": null,
+        ".group-milestone-form-grid": {
+          "x": 296,
+          "y": 295,
+          "width": 1210,
+          "height": 699.90625
+        }
+      }
+    }
+  },
+  "errors": []
+}
