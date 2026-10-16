@@ -1,0 +1,29 @@
+{
+  "screen": "12-session-summary",
+  "title": "Session summary",
+  "heading": "A moment for your learning.",
+  "labels": [
+    "My Courses / Session summary",
+    "Your session has ended. Take a breath.",
+    "Introduction to Python",
+    "Coursera",
+    "Open course",
+    "Session time",
+    "30 min",
+    "Time on the session timer",
+    "Planned time",
+    "Your session target",
+    "Keep a thought from today",
+    "Optional",
+    "What would you like to remember?",
+    "An idea, a question, or something to practise next...",
+    "Save session",
+    "Discard session",
+    "Your reflection is optional.",
+    "What’s next?",
+    "Return to your course or make time for another session.",
+    "Plan next session"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

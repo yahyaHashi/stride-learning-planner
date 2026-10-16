@@ -1,0 +1,24 @@
+{
+  "screen": "04-onboarding-goal",
+  "title": "Learning goal",
+  "heading": "What’s your learning goal?",
+  "labels": [
+    "Step 2",
+    "Skip for now",
+    "Tell us what brings you here.",
+    "Choose your main goal. You can change it later.",
+    "Build a skill",
+    "Grow your knowledge in something new.",
+    "Finish a course",
+    "Stay on track with a course you’ve started.",
+    "Prepare for a job",
+    "Learn skills for your next opportunity.",
+    "Explore my curiosity",
+    "Discover topics that interest you.",
+    "Continue",
+    "Back",
+    "Give your curiosity direction."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

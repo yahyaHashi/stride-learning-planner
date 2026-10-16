@@ -1,0 +1,25 @@
+{
+  "screen": "12-session-summary",
+  "referenceUnchanged": true,
+  "images": [
+    {
+      "file": "spark-session-finished.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 937816,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 1180,
+      "top": 110,
+      "width": 295,
+      "height": 205,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "svgCount": 12
+}

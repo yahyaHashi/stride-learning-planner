@@ -1,0 +1,51 @@
+{
+  "number": 4,
+  "id": "04-onboarding-goal",
+  "title": "Learning goal",
+  "heading": "What’s your learning goal?",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/chart-no-axes-column-increasing.svg",
+    "icons/book-open.svg",
+    "icons/business.svg",
+    "icons/search.svg"
+  ],
+  "ui": [
+    "ui/radio-selected.svg",
+    "ui/radio-empty.svg",
+    "ui/caption-underline.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-goal.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 1041859,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 905,
+      "top": 175,
+      "width": 625,
+      "height": 550,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "split-auth"
+}

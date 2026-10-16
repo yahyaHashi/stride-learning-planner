@@ -1,0 +1,57 @@
+{
+  "screen": "03-onboarding-interests",
+  "title": "Learning interests",
+  "heading": "What would you like to learn?",
+  "labels": [],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority.",
+  "previousScreenCopy": {
+    "screen": "03-onboarding-interests",
+    "stepLabel": "Step 1",
+    "skipAction": "Skip for now",
+    "heading": "What would you like to learn?",
+    "subtitle": "Choose the topics that spark your curiosity.",
+    "helper": "Pick as many as you like. You can change these later.",
+    "topics": [
+      {
+        "id": "technology",
+        "label": "Technology",
+        "icon": "technology.svg"
+      },
+      {
+        "id": "design",
+        "label": "Design",
+        "icon": "design.svg"
+      },
+      {
+        "id": "business",
+        "label": "Business",
+        "icon": "business.svg"
+      },
+      {
+        "id": "languages",
+        "label": "Languages",
+        "icon": "languages.svg"
+      },
+      {
+        "id": "science",
+        "label": "Science",
+        "icon": "science.svg"
+      },
+      {
+        "id": "personal-growth",
+        "label": "Personal growth",
+        "icon": "personal-growth.svg"
+      }
+    ],
+    "exampleSelectedTopics": [
+      "technology",
+      "design"
+    ],
+    "selectionCountTemplate": "{count} interests selected",
+    "selectionCountSingular": "1 interest selected",
+    "primaryAction": "Continue",
+    "footerHelper": "Your choices help shape your learning space.",
+    "illustrationCaption": "Follow your curiosity."
+  }
+}

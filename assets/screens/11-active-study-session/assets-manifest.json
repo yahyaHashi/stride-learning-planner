@@ -1,0 +1,59 @@
+{
+  "number": 11,
+  "id": "11-active-study-session",
+  "title": "Active study session",
+  "heading": "You\u2019re in your learning zone.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/arrow-left.svg",
+    "icons/external-link.svg",
+    "icons/pencil.svg",
+    "icons/pause.svg",
+    "icons/square.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/code-course-thumbnail.svg",
+    "ui/timer-active.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-reading-open.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 1004422,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "production-reference-illustration",
+      "left": 1150,
+      "top": 665,
+      "width": 285,
+      "height": 215,
+      "fidelity": "Unmodified artwork-only source region, visually reviewed for production. No UI text or controls."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "desktop-app-shell"
+}

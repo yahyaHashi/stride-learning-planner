@@ -1,0 +1,62 @@
+{
+  "number": 15,
+  "id": "15-planner-scheduled",
+  "title": "Planner with scheduled session",
+  "heading": "Make room for learning.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/plus.svg",
+    "icons/chevron-left.svg",
+    "icons/chevron-right.svg",
+    "icons/chevron-down.svg",
+    "icons/circle-check.svg",
+    "icons/x.svg",
+    "icons/clock.svg",
+    "icons/hourglass.svg",
+    "icons/notebook-pen.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/code-course-thumbnail.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-calendar.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 938087,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 1180,
+      "top": 720,
+      "width": 265,
+      "height": 180,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "desktop-app-shell"
+}

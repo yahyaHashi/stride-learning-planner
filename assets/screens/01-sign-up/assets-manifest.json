@@ -1,0 +1,47 @@
+{
+  "number": 1,
+  "id": "01-sign-up",
+  "title": "Sign up",
+  "heading": "Start your learning journey.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/eye.svg",
+    "icons/eye-off.svg"
+  ],
+  "ui": [
+    "ui/caption-underline.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-reading.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 933439,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 870,
+      "top": 150,
+      "width": 660,
+      "height": 580,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "split-auth"
+}

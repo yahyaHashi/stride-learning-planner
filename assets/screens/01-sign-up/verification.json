@@ -1,0 +1,28 @@
+{
+  "screen": "01-sign-up",
+  "illustration": {
+    "width": 1536,
+    "height": 1024,
+    "format": "png",
+    "hasAlpha": true,
+    "fullyTransparentPixels": 933439,
+    "maxAlpha": 254,
+    "productionFile": "spark-reading.png",
+    "method": "Built-in ImageGen edit from approved screenshot"
+  },
+  "svgChecks": {
+    "rendered": [
+      "eye.svg",
+      "eye-off.svg",
+      "caption-underline.svg"
+    ],
+    "embeddedRaster": false
+  },
+  "referenceUnchanged": true,
+  "visualChecks": [
+    "Ideas / Skills / A Brighter You labels",
+    "Both plants and all accent rays complete",
+    "No page UI or caption in illustration",
+    "Reviewed on peach background"
+  ]
+}

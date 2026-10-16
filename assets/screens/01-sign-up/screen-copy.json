@@ -1,0 +1,19 @@
+{
+  "screen": "01-sign-up",
+  "heading": "Start your learning journey.",
+  "subtitle": "Create your Stride account.",
+  "emailLabel": "Email address",
+  "emailPlaceholder": "you@example.com",
+  "passwordLabel": "Password",
+  "passwordPlaceholder": "Create a password",
+  "passwordHelper": "Use at least 8 characters.",
+  "primaryAction": "Create account",
+  "agreementPrefix": "By creating an account, you agree to our",
+  "termsLink": "Terms",
+  "agreementConnector": "and",
+  "privacyLink": "Privacy Policy",
+  "returningLearnerPrompt": "Already have an account?",
+  "loginLink": "Log in",
+  "illustrationCaption": "Your learning story starts here.",
+  "bookLabels": ["Ideas", "Skills", "A Brighter You"]
+}

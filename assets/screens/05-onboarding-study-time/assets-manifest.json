@@ -1,0 +1,48 @@
+{
+  "number": 5,
+  "id": "05-onboarding-study-time",
+  "title": "Study time",
+  "heading": "Make time for learning",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/clock.svg"
+  ],
+  "ui": [
+    "ui/radio-selected.svg",
+    "ui/radio-empty.svg",
+    "ui/caption-underline.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-study-clock.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 748467,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 910,
+      "top": 185,
+      "width": 620,
+      "height": 510,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "split-auth"
+}

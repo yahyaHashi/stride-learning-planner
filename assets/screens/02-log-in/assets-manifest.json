@@ -1,0 +1,47 @@
+{
+  "number": 2,
+  "id": "02-log-in",
+  "title": "Log in",
+  "heading": "Welcome back.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/eye.svg",
+    "icons/eye-off.svg"
+  ],
+  "ui": [
+    "ui/caption-underline.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-waving.png",
+      "role": "transparent-illustration",
+      "width": 1374,
+      "height": 1145,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 910782,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 900,
+      "top": 155,
+      "width": 620,
+      "height": 540,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "split-auth"
+}

@@ -1,0 +1,57 @@
+{
+  "number": 10,
+  "id": "10-study-session",
+  "title": "Study session \u2014 ready",
+  "heading": "Time to focus.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/arrow-left.svg",
+    "icons/external-link.svg",
+    "icons/play.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/code-course-thumbnail.svg",
+    "ui/timer-ready.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-book.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 1010575,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "production-reference-illustration",
+      "left": 1130,
+      "top": 680,
+      "width": 295,
+      "height": 200,
+      "fidelity": "Unmodified artwork-only source region, visually reviewed for production. No UI text or controls."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": false,
+  "layout": "desktop-app-shell"
+}

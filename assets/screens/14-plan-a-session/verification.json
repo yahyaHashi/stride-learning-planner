@@ -1,0 +1,25 @@
+{
+  "screen": "14-plan-a-session",
+  "referenceUnchanged": true,
+  "images": [
+    {
+      "file": "spark-calendar.png",
+      "role": "transparent-illustration",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 938087,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 1150,
+      "top": 690,
+      "width": 300,
+      "height": 197,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    }
+  ],
+  "svgCount": 15
+}

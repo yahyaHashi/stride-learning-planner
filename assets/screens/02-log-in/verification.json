@@ -1,0 +1,23 @@
+{
+  "screen": "02-log-in",
+  "illustration": {
+    "width": 1374,
+    "height": 1145,
+    "format": "png",
+    "hasAlpha": true,
+    "fullyTransparentPixels": 910782,
+    "maxAlpha": 255,
+    "productionFile": "spark-waving.png",
+    "method": "Built-in ImageGen edit from approved Log in screenshot"
+  },
+  "svgChecks": {
+    "rendered": [
+      "eye.svg",
+      "eye-off.svg",
+      "caption-underline.svg"
+    ],
+    "embeddedRaster": false,
+    "sharedWithScreen01": true
+  },
+  "referenceUnchanged": true
+}

@@ -1,0 +1,25 @@
+{
+  "screen": "06-onboarding-first-course",
+  "title": "First course",
+  "heading": "Add your first course",
+  "labels": [
+    "Step 4",
+    "Skip for now",
+    "Bring the course you’re learning into Stride.",
+    "From Coursera or any other platform.",
+    "Course name",
+    "e.g. Introduction to Python",
+    "Learning platform",
+    "Coursera",
+    "Choose another platform if needed.",
+    "Course link (optional)",
+    "Paste your course URL",
+    "Learn on your platform. Track your progress here.",
+    "Add course & continue",
+    "I’ll add one later",
+    "Back",
+    "A new chapter starts here."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

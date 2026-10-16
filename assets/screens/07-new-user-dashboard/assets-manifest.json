@@ -1,0 +1,155 @@
+{
+  "number": 7,
+  "id": "07-new-user-dashboard",
+  "title": "New learner dashboard",
+  "heading": "Welcome to Stride.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/sparkles.svg",
+    "icons/flame.svg",
+    "icons/external-link.svg",
+    "icons/arrow-right.svg",
+    "icons/palette.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/code-course-thumbnail.svg",
+    "ui/level-badge.svg",
+    "ui/daily-goal-ring.svg",
+    "ui/xp-spark.svg",
+    "ui/streak-flame.svg",
+    "ui/community-users.svg"
+  ],
+  "images": [
+    {
+      "file": "spark-dashboard.png",
+      "role": "transparent-illustration",
+      "width": 1774,
+      "height": 887,
+      "hasAlpha": true,
+      "fullyTransparentPixels": 1010216,
+      "fidelity": "ImageGen reference-based recreation; not pixel-identical"
+    },
+    {
+      "file": "illustration-source-crop.png",
+      "role": "original-reference-region",
+      "left": 1010,
+      "top": 95,
+      "width": 490,
+      "height": 255,
+      "fidelity": "Unmodified screenshot region, with original background and any nearby UI. Use transparent-illustration for isolated production art."
+    },
+    {
+      "file": "spark-dashboard-original.png",
+      "role": "production-reference-illustration",
+      "width": 490,
+      "height": 255,
+      "fidelity": "Original artwork-only region, visually checked to contain no app text or controls."
+    }
+  ],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels",
+    "sourceArtworkRegions": {
+      "source-logo": {
+        "box": [
+          37,
+          32,
+          193,
+          81
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-avatar": {
+        "box": [
+          1450,
+          14,
+          1502,
+          66
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-level": {
+        "box": [
+          330,
+          395,
+          387,
+          458
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-xp": {
+        "box": [
+          725,
+          399,
+          775,
+          451
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-flame": {
+        "box": [
+          1147,
+          395,
+          1195,
+          457
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-course": {
+        "box": [
+          320,
+          574,
+          423,
+          674
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-community": {
+        "box": [
+          652,
+          857,
+          732,
+          942
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      },
+      "source-design": {
+        "box": [
+          1081,
+          857,
+          1162,
+          942
+        ],
+        "content": "Artwork only; no labels, controls or adjacent UI text."
+      }
+    },
+    "productionUi": "Prepared SVG UI icons and avatar; raster UI crops are reference-only. Shared Logo uses stride-mark.svg with the bundled DM Serif Display wordmark to avoid the traced logo contours."
+  },
+  "noMascot": false,
+  "layout": "desktop-app-shell",
+  "referenceOnlyUi": [
+    "ui/source-logo.png",
+    "ui/source-avatar.png",
+    "ui/source-level.png",
+    "ui/source-xp.png",
+    "ui/source-flame.png",
+    "ui/source-course.png",
+    "ui/source-community.png",
+    "ui/source-design.png"
+  ]
+}

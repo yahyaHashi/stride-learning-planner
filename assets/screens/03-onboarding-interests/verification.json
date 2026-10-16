@@ -1,0 +1,37 @@
+{
+  "screen": "03-onboarding-interests",
+  "illustration": {
+    "width": 1374,
+    "height": 1145,
+    "format": "png",
+    "hasAlpha": true,
+    "fullyTransparentPixels": 977161,
+    "maxAlpha": 255,
+    "productionFile": "spark-curiosity.png",
+    "method": "Built-in ImageGen edit from approved screen reference"
+  },
+  "svgChecks": {
+    "rendered": [
+      "business.svg",
+      "caption-underline.svg",
+      "design.svg",
+      "languages.svg",
+      "personal-growth.svg",
+      "science.svg",
+      "selected-indicator.svg",
+      "selection-empty.svg",
+      "technology.svg"
+    ],
+    "embeddedRaster": false,
+    "topicCount": 6,
+    "topicSource": "Lucide v1.31.0 outline equivalents and native reference-based vectors"
+  },
+  "referenceUnchanged": true,
+  "visualChecks": [
+    "All three floating props present",
+    "Curious Spark expression and complete star silhouette",
+    "No UI text within illustration",
+    "Transparent cutout reviewed on peach",
+    "Six topic icons reviewed"
+  ]
+}
