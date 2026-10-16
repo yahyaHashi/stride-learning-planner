@@ -1,0 +1,29 @@
+{
+  "screen": "08-my-courses",
+  "title": "My Courses",
+  "heading": "My Courses",
+  "labels": [
+    "Your courses. Your pace.",
+    "Add a course",
+    "1 course",
+    "Ready for your first learning session.",
+    "Search your courses",
+    "All platforms",
+    "All (1)",
+    "In progress (0)",
+    "Completed (0)",
+    "Introduction to Python",
+    "Coursera",
+    "Not started",
+    "0% logged",
+    "Track progress as you learn.",
+    "View course",
+    "Open on Coursera",
+    "Learning happens everywhere.",
+    "Add courses from Coursera or any platform you use.",
+    "Keep your learning in one place.",
+    "Progress is updated by you after each session."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

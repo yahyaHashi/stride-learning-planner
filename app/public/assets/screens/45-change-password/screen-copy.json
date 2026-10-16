@@ -1,0 +1,18 @@
+{
+  "screen": "45-change-password",
+  "title": "Change password",
+  "heading": "Change password",
+  "labels": [
+    "Settings / Account / Change password",
+    "Back to Account",
+    "Current password",
+    "Forgot password?",
+    "New password",
+    "Confirm new password",
+    "Choose a password you do not use elsewhere.",
+    "Update password",
+    "Cancel"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

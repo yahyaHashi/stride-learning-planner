@@ -1,0 +1,14 @@
+{
+  "screen": "02-log-in",
+  "heading": "Welcome back.",
+  "subtitle": "Let’s pick up where you left off.",
+  "emailLabel": "Email address",
+  "emailPlaceholder": "you@example.com",
+  "passwordLabel": "Password",
+  "passwordPlaceholder": "Enter your password",
+  "forgotPasswordLink": "Forgot password?",
+  "primaryAction": "Log in",
+  "newLearnerPrompt": "New to Stride?",
+  "signupLink": "Create an account",
+  "illustrationCaption": "Your next discovery awaits."
+}

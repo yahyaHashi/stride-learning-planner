@@ -1,0 +1,32 @@
+{
+  "screen": "11-active-study-session",
+  "title": "Active study session",
+  "heading": "You’re in your learning zone.",
+  "labels": [
+    "My Courses / Study session",
+    "Back to course",
+    "Stay curious. Keep going.",
+    "Introduction to Python",
+    "Coursera",
+    "Open course",
+    "Study session",
+    "In progress",
+    "25:00",
+    "Time remaining",
+    "5 min",
+    "elapsed",
+    "30 min",
+    "planned",
+    "Pause",
+    "End session",
+    "Take a break whenever you need.",
+    "Your focus for today",
+    "Session intention",
+    "Practise Python basics",
+    "Edit intention",
+    "Let curiosity keep you company.",
+    "One idea at a time."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

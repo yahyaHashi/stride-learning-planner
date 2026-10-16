@@ -1,0 +1,27 @@
+{
+  "screen": "21-create-post",
+  "title": "Create a post",
+  "heading": "Create a post",
+  "labels": [
+    "Community / Create a post",
+    "Back to circle",
+    "Posting in",
+    "Our Data Learning Journey",
+    "Question",
+    "Discussion",
+    "Title",
+    "What would you like help with?",
+    "Details",
+    "Explain your question and what you’ve tried...",
+    "Visible to members of this community.",
+    "Post question",
+    "Cancel",
+    "Make it easy to answer.",
+    "Give your question a clear title.",
+    "Add context or an example.",
+    "Share what you’ve tried.",
+    "Write in Somali or English."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

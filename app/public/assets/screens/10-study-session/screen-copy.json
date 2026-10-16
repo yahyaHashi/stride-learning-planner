@@ -1,0 +1,31 @@
+{
+  "screen": "10-study-session",
+  "title": "Study session — ready",
+  "heading": "Time to focus.",
+  "labels": [
+    "My Courses / Study session",
+    "Back to course",
+    "Make space for your next discovery.",
+    "Introduction to Python",
+    "Coursera",
+    "Open course",
+    "Study session",
+    "30:00",
+    "Ready to begin",
+    "Session length",
+    "15 min",
+    "30 min",
+    "45 min",
+    "60 min",
+    "Start session",
+    "Open your course when you’re ready.",
+    "Your focus for today",
+    "What would you like to work on?",
+    "e.g. Practise Python basics",
+    "A simple intention can help you focus.",
+    "One session. A fresh discovery.",
+    "Keep your course open and settle into learning."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

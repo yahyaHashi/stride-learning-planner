@@ -1,0 +1,32 @@
+{
+  "screen": "31-group-session-details",
+  "title": "Group session details",
+  "heading": "Python practice together",
+  "labels": [
+    "Community / Study plan",
+    "Back to Study plan",
+    "Upcoming",
+    "Edit session",
+    "Date",
+    "Thu, Oct 8, 2026",
+    "Time",
+    "8:00–8:45 PM",
+    "Time zone",
+    "Africa/Mogadishu (UTC+3)",
+    "Learning focus",
+    "Work through beginner exercises and discuss questions.",
+    "Linked resource",
+    "No resource linked",
+    "Meeting link",
+    "Add meeting link",
+    "Add a meeting link for your group session.",
+    "Attendees",
+    "1 attending",
+    "You",
+    "Organizer",
+    "Invite friends",
+    "Session participation does not mark your course complete."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

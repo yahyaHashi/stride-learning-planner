@@ -1,0 +1,14 @@
+{
+  "screen": "50-reset-password",
+  "title": "Reset password",
+  "heading": "Set a new password",
+  "labels": [
+    "Choose a password for your Stride account.",
+    "New password",
+    "Confirm new password",
+    "Reset password",
+    "Back to log in"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

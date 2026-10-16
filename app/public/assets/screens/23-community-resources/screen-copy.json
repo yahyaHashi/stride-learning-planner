@@ -1,0 +1,26 @@
+{
+  "screen": "23-community-resources",
+  "title": "Community resources",
+  "heading": "Resources",
+  "labels": [
+    "Community / Resources",
+    "Back to Community",
+    "Our Data Learning Journey",
+    "Discussions",
+    "Resources",
+    "Study plan",
+    "Members (1)",
+    "Useful things, kept in one place.",
+    "Add resource",
+    "Search resources",
+    "Newest first",
+    "All",
+    "Links",
+    "Notes",
+    "Files",
+    "No resources shared yet.",
+    "Add a link, note, or file your circle can use."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

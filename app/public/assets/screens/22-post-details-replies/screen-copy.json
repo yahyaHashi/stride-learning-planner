@@ -1,0 +1,30 @@
+{
+  "screen": "22-post-details-replies",
+  "title": "Post details and replies",
+  "heading": "How should we practise after each lesson?",
+  "labels": [
+    "Community / Post details",
+    "Back to discussions",
+    "Question",
+    "You",
+    "Just now",
+    "Waxaan rabaa inaan cashar kasta kadib sameeyo practice yar. Max ku bilaabaa: exercises mise mini project?",
+    "Save",
+    "0 replies",
+    "Replies",
+    "Oldest first",
+    "No replies yet.",
+    "Replies from your circle will appear here.",
+    "Your reply",
+    "Add an explanation, example, or question...",
+    "Post reply",
+    "In this community",
+    "Our Data Learning Journey",
+    "Data Science",
+    "View community",
+    "Reply with care",
+    "Keep replies helpful and focused on the question."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

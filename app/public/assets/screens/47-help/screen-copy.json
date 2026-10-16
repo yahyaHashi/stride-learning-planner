@@ -1,0 +1,23 @@
+{
+  "screen": "47-help",
+  "title": "Help",
+  "heading": "Help",
+  "labels": [
+    "Settings / Help",
+    "Back to Account",
+    "Using Stride",
+    "How do I add a course?",
+    "Go to My Courses and choose Add a course. You can track courses from Coursera or another platform.",
+    "Can I change my learning target?",
+    "How do I plan a study session?",
+    "How do I invite friends to my community?",
+    "How do I manage notifications?",
+    "Quick links",
+    "My Courses",
+    "Planner",
+    "Community",
+    "Notification settings"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

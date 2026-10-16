@@ -1,0 +1,31 @@
+{
+  "screen": "43-notification-settings",
+  "title": "Settings — Notifications",
+  "heading": "Settings",
+  "labels": [
+    "Settings / Notifications",
+    "Learning preferences",
+    "Notifications",
+    "Account",
+    "Notification preferences",
+    "Choose what you want to hear about.",
+    "Notification",
+    "In-app",
+    "Email",
+    "Planned study sessions",
+    "Reminders for sessions in your Planner.",
+    "Group sessions",
+    "Updates about your circle’s study sessions.",
+    "Replies and mentions",
+    "When someone responds to you.",
+    "Community invitations",
+    "Invitations to learn together.",
+    "Weekly learning summary",
+    "A look at your learning week.",
+    "Notifications appear under the bell in Stride.",
+    "Save changes",
+    "Cancel"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

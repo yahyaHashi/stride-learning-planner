@@ -1,0 +1,26 @@
+{
+  "screen": "24-add-resource",
+  "title": "Add resource",
+  "heading": "Add a resource",
+  "labels": [
+    "Community / Add resource",
+    "Back to resources",
+    "Share with Our Data Learning Journey.",
+    "Resource type",
+    "Link",
+    "Note",
+    "File",
+    "Title",
+    "Give this resource a clear name",
+    "URL",
+    "https://...",
+    "Description (optional)",
+    "Why might your circle find this useful?",
+    "Share resource",
+    "Cancel",
+    "Sharing a link",
+    "Use a direct link to an article, video, tool, or learning resource."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

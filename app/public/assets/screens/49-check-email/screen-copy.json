@@ -1,0 +1,14 @@
+{
+  "screen": "49-check-email",
+  "title": "Recovery — Check email",
+  "heading": "Check your email.",
+  "labels": [
+    "If an account exists for that email, you’ll receive a password reset link.",
+    "Check your spam folder if needed.",
+    "Back to log in",
+    "Try another email",
+    "Resend link"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

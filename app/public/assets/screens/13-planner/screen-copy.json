@@ -1,0 +1,32 @@
+{
+  "screen": "13-planner",
+  "title": "Planner",
+  "heading": "Make room for learning.",
+  "labels": [
+    "Plan sessions that fit your week.",
+    "Plan a session",
+    "0 sessions planned",
+    "Your daily target: 30 minutes",
+    "Edit target",
+    "This week",
+    "Today",
+    "Week",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Your week is open.",
+    "Choose a day to plan your first session.",
+    "Select a day to add a session.",
+    "Up next",
+    "Nothing scheduled yet",
+    "Your next planned session will appear here.",
+    "A little space for curiosity.",
+    "Your plan can change with you."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

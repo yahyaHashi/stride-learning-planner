@@ -1,0 +1,25 @@
+{
+  "screen": "05-onboarding-study-time",
+  "title": "Study time",
+  "heading": "Make time for learning",
+  "labels": [
+    "Step 3",
+    "Skip for now",
+    "How much time can you set aside?",
+    "Choose a daily target that fits your routine.",
+    "15 minutes",
+    "A quick learning break",
+    "30 minutes",
+    "Time to explore and practise",
+    "45 minutes",
+    "Room for deeper focus",
+    "60 minutes",
+    "An hour to build momentum",
+    "You can adjust your target anytime.",
+    "Continue",
+    "Back",
+    "Find your learning rhythm."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

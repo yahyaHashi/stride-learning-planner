@@ -1,0 +1,24 @@
+{
+  "screen": "44-account-settings",
+  "title": "Settings — Account",
+  "heading": "Settings",
+  "labels": [
+    "Settings / Account",
+    "Learning preferences",
+    "Notifications",
+    "Account",
+    "Email address",
+    "Use the address you sign in with.",
+    "learner@example.com",
+    "Update email",
+    "Password",
+    "Change password",
+    "Help and guidance",
+    "Find answers about using Stride.",
+    "Open Help",
+    "Log out",
+    "Log out on this device."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}
