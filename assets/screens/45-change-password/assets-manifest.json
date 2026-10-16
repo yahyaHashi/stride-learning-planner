@@ -1,0 +1,37 @@
+{
+  "number": 45,
+  "id": "45-change-password",
+  "title": "Change password",
+  "heading": "Change password",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg",
+    "icons/arrow-left.svg",
+    "icons/eye.svg",
+    "icons/eye-off.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/lock-key-decoration.svg"
+  ],
+  "images": [],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": true,
+  "layout": "desktop-app-shell"
+}

@@ -1,0 +1,27 @@
+{
+  "screen": "39-circle-rankings",
+  "title": "Circle Rankings — initial state",
+  "heading": "Rankings",
+  "labels": [
+    "Rankings / My circles",
+    "This week",
+    "All time",
+    "My circles",
+    "Our Data Learning Journey",
+    "Oct 5–11, 2026",
+    "Circle standings",
+    "1 member",
+    "No standings yet",
+    "Your circle is just getting started.",
+    "Your circle activity",
+    "You",
+    "0 XP",
+    "Not ranked yet",
+    "Open community",
+    "Invite your learning partners",
+    "Bring friends into your shared learning journey.",
+    "Invite friends"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

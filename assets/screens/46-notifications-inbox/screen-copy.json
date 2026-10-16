@@ -1,0 +1,14 @@
+{
+  "screen": "46-notifications-inbox",
+  "title": "Notifications inbox",
+  "heading": "Notifications",
+  "labels": [
+    "Notification settings",
+    "All",
+    "Unread",
+    "No notifications yet",
+    "Updates about your learning and communities will appear here."
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

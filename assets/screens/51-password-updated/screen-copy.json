@@ -1,0 +1,11 @@
+{
+  "screen": "51-password-updated",
+  "title": "Password updated",
+  "heading": "Password updated.",
+  "labels": [
+    "You can now log in with your new password.",
+    "Back to log in"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

@@ -1,0 +1,33 @@
+{
+  "screen": "41-edit-profile",
+  "title": "Edit profile",
+  "heading": "Edit profile",
+  "labels": [
+    "Your account / Edit profile",
+    "Back to profile",
+    "Profile photo",
+    "Upload photo",
+    "Optional. Choose a photo that represents you.",
+    "Display name",
+    "Enter your display name",
+    "Bio (optional)",
+    "Tell your learning community a little about yourself.",
+    "Learning interests",
+    "Choose the fields you want to explore.",
+    "Arts and Humanities",
+    "Business",
+    "Computer Science",
+    "Data Science",
+    "Health",
+    "Information Technology",
+    "Language Learning",
+    "Math and Logic",
+    "Personal Development",
+    "Physical Science and Engineering",
+    "Social Sciences",
+    "Save changes",
+    "Cancel"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

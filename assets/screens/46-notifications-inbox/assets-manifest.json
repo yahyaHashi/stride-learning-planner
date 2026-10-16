@@ -1,0 +1,34 @@
+{
+  "number": 46,
+  "id": "46-notifications-inbox",
+  "title": "Notifications inbox",
+  "heading": "Notifications",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [
+    "icons/house.svg",
+    "icons/book-open.svg",
+    "icons/calendar-days.svg",
+    "icons/users.svg",
+    "icons/trophy.svg",
+    "icons/settings.svg",
+    "icons/bell.svg"
+  ],
+  "ui": [
+    "ui/avatar-placeholder.svg",
+    "ui/inbox-state.svg"
+  ],
+  "images": [],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels"
+  },
+  "noMascot": true,
+  "layout": "desktop-app-shell"
+}

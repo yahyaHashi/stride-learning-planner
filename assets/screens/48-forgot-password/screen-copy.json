@@ -1,0 +1,14 @@
+{
+  "screen": "48-forgot-password",
+  "title": "Forgot password",
+  "heading": "Forgot your password?",
+  "labels": [
+    "Back to log in",
+    "Enter the email you use for Stride.",
+    "Email address",
+    "you@example.com",
+    "Send reset link"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}

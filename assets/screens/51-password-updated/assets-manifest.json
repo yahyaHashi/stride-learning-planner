@@ -1,0 +1,29 @@
+{
+  "number": 51,
+  "id": "51-password-updated",
+  "title": "Password updated",
+  "heading": "Password updated.",
+  "reference": "reference.png",
+  "referenceWidth": 1536,
+  "referenceHeight": 1024,
+  "logo": "stride-logo.svg",
+  "icons": [],
+  "ui": [
+    "ui/success-state.svg",
+    "ui/top-peach-accent.svg"
+  ],
+  "images": [],
+  "copy": "screen-copy.json",
+  "brief": "screen-brief.md",
+  "fidelity": {
+    "logo": "Previously delivered native vector reconstruction",
+    "icons": "Lucide outline equivalents or native reference-based vectors",
+    "sourceReference": "Unchanged original full screen PNG",
+    "transparentIllustration": "Reference-based recreation; source crop preserves original pixels",
+    "topAccent": "Native SVG decoration; replaces screenshot crop.",
+    "sourceLogo": "Artwork-only brand crop from 51-password-updated.png [78,46,252,102].",
+    "stateArtwork": "Native vector UI state; scales without raster pixelation."
+  },
+  "noMascot": true,
+  "layout": "centered-auth"
+}

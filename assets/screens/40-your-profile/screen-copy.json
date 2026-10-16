@@ -1,0 +1,31 @@
+{
+  "screen": "40-your-profile",
+  "title": "Your profile — initial state",
+  "heading": "Your profile",
+  "labels": [
+    "Your account / Profile",
+    "Edit profile",
+    "You",
+    "Bio not added yet.",
+    "Learning snapshot",
+    "Level",
+    "1",
+    "XP",
+    "0 XP",
+    "Streak",
+    "Not started",
+    "Learning interests",
+    "Chosen during onboarding. You can update them anytime.",
+    "Data Science",
+    "Computer Science",
+    "My community",
+    "The circle you’re part of.",
+    "Our Data Learning Journey",
+    "Open community",
+    "Recent learning",
+    "No study sessions yet.",
+    "Start learning"
+  ],
+  "sourceBrief": "screen-brief.md",
+  "notes": "Transcribed design reference copy; sample names, scores, dates and selections are illustrative. Source brief includes later design revisions; reference.png is the final visual authority."
+}
