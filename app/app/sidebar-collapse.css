@@ -92,8 +92,8 @@
   .dashboard-shell .sidebar-bottom::before { margin-inline: calc(10 * var(--sidebar-unit)); }
   .dashboard-shell .dashboard-sidebar .account-button {
     min-height: calc(61 * var(--sidebar-unit));
-    gap: calc(16 * var(--sidebar-unit));
-    padding-left: calc(17 * var(--sidebar-unit));
+    gap: calc(12 * var(--sidebar-unit));
+    padding-left: calc(15 * var(--sidebar-unit));
     font-size: clamp(16px, 1.35vw, 20px);
   }
 
