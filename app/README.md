@@ -49,6 +49,6 @@ Privacy Policy and Terms version 1.0 are published at `/privacy` and `/terms`, e
 
 In-app notifications work; email/push study reminders do not. Self-service account deletion/export and direct account email/password changes are not available; password recovery is implemented. The owner reports Google Audience is In production; a genuinely new-account signup on the hosted URL remains to be checked. Actual phone Safari/Android checks and a two-device invitation journey remain to be exercised on the hosted URL.
 
-Development-only `/preview/*` flows use isolated local fixtures and never create real accounts or earned progress. `/preview/*` and `/dev/foundation` return 404 in production. Browser checks use `npm run test:e2e`; Playwright supports desktop and phone Chromium projects. `/api/health` reports application liveness only.
+Development-only `/preview/*` flows use isolated local fixtures and never create real accounts or earned progress. `/preview/*` and `/dev/foundation` return 404 in normal production builds. GitHub Actions sets `STRIDE_E2E_ROUTES=1` only for its disposable test build so browser checks can run against `next start`; do not deploy that build. Browser checks use `npm run test:e2e`; Playwright supports desktop and phone Chromium projects. `/api/health` reports application liveness only.
 
 Profile photo selection opens a crop/zoom editor before Save photo uploads it. See the readiness document for verification; no extra database migration or image-editor dependency is required.

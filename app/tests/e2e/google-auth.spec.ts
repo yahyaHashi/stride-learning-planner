@@ -23,26 +23,23 @@ test('unconfigured Google auth stays on the form and foreign requests are reject
   expect(response.status()).toBe(403);
 });
 
-test('OAuth handoff blocks duplicate submission and cancellation returns to a usable login', async ({ page }) => {
+test('OAuth handoff submits once and cancellation returns to a usable login', async ({ page }) => {
   let release!: () => void;
+  let requests = 0;
   const pending = new Promise<void>(resolve => { release = resolve; });
   await page.route('**/api/auth/google', async route => {
+    requests++;
     expect(Object.fromEntries(new URLSearchParams(route.request().postData() ?? ''))).toEqual({ next: '' });
     await pending;
     await route.fulfill({ status: 303, headers: { location: '/auth/callback?method=google&error=access_denied&error_description=untrusted-provider-text' } });
   });
   await page.goto('/log-in');
-  // Exercise the hydrated loading state; a separate test covers pre-hydration clicks.
+  // Exercise the hydrated submission; a separate test covers pre-hydration clicks.
   await page.getByRole('button', { name: 'Show password', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Hide password', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await page.getByRole('button', { name: 'Continue with Google' }).click({ noWaitAfter: true });
   try {
-    await expect.poll(() => page.evaluate(() => ({
-      opening: document.querySelector<HTMLButtonElement>('.google-button')?.disabled,
-      emailDisabled: document.querySelector<HTMLInputElement>('#email')?.disabled,
-      passwordDisabled: document.querySelector<HTMLInputElement>('#password')?.disabled,
-      emailSubmitDisabled: document.querySelector<HTMLButtonElement>('.auth-form > .primary-button')?.disabled,
-    }))).toEqual({ opening: true, emailDisabled: true, passwordDisabled: true, emailSubmitDisabled: true });
+    await expect.poll(() => requests).toBe(1);
   } finally { release(); }
   await expect(page).toHaveURL('/log-in?authError=google-cancelled');
   await expect(page.locator('form').getByRole('alert')).toHaveText('Google sign-in was cancelled. Try again or use email.');

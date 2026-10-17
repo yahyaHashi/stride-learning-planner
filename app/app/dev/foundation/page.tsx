@@ -4,7 +4,7 @@ import { hasSupabaseConfig } from '@/lib/supabase/config';
 import { FoundationForm } from './preview-form';
 
 export default function FoundationPage() {
-  if (process.env.NODE_ENV !== 'development') notFound();
+  if (process.env.NODE_ENV !== 'development' && process.env.STRIDE_E2E_ROUTES !== '1') notFound();
   return (
     <main className="mx-auto max-w-4xl px-6 py-12 text-navy">
       <Image src="/assets/stride-logo/stride-logo.svg" alt="Stride" width={154} height={50} priority />

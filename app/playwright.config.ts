@@ -14,7 +14,7 @@ export default defineConfig({
   ],
   webServer: [
     { command: 'node tests/fixtures/recovery-auth-server.mjs', url: 'http://127.0.0.1:54329/health', reuseExistingServer: !process.env.CI },
-    { command: 'npm run dev', url: 'http://127.0.0.1:3000/api/health', reuseExistingServer: !process.env.CI, timeout: 120000,
-      env: { NEXT_PUBLIC_SUPABASE_URL: 'http://127.0.0.1:54329', NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_e2e_fixture' } },
+    { command: process.env.CI ? 'npm run start' : 'npm run dev', url: 'http://127.0.0.1:3000/api/health', reuseExistingServer: !process.env.CI, timeout: 120000,
+      env: { NEXT_PUBLIC_SUPABASE_URL: 'http://127.0.0.1:54329', NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_e2e_fixture', STRIDE_E2E_ROUTES: '1' } },
   ],
 });
