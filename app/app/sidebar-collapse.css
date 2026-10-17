@@ -42,6 +42,11 @@
 
   .dashboard-shell.sidebar-resized .dashboard-sidebar { width: var(--rail-width); }
   .dashboard-shell.sidebar-resized .dashboard-main { width: calc(100% - var(--rail-width)); margin-left: var(--rail-width); }
+  .dashboard-shell.sidebar-resized:not(.sidebar-collapsed) .dashboard-sidebar .account-button {
+    gap: clamp(8px, calc(var(--rail-width) * .065 - 4px), 19px);
+    padding-left: clamp(10px, calc(var(--rail-width) * .06), 21px);
+    font-size: clamp(15px, calc(var(--rail-width) * .08), 18px);
+  }
 
   .dashboard-shell:not(.sidebar-collapsed) .dashboard-sidebar .nav-item {
     font-size: clamp(16px, 1.45vw, 22px);
@@ -58,11 +63,19 @@
   }
 
   .dashboard-shell .dashboard-sidebar .nav-item {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
     min-height: calc(61 * var(--sidebar-unit));
     padding: calc(14 * var(--sidebar-unit)) calc(23 * var(--sidebar-unit));
     gap: calc(28 * var(--sidebar-unit));
     line-height: 1.5;
     border-radius: calc(11 * var(--sidebar-unit));
+  }
+  .dashboard-shell .dashboard-sidebar .nav-label {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .dashboard-shell .dashboard-sidebar .nav-item .stride-icon,

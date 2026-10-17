@@ -105,7 +105,7 @@ test('recovery API rejects unsafe requests and expired callbacks render a new-li
   const foreign = await request.post('/api/auth/forgot-password', { headers: { origin: 'https://example.org' }, data: { email: 'preview@example.test' } });
   expect(foreign.status()).toBe(403);
   const response = await request.post('/api/auth/forgot-password', { headers: { origin: 'http://127.0.0.1:3000' }, data: { email: 'preview@example.test' } });
-  expect(response.status()).toBe(503);
+  expect(response.status()).toBe(200);
   await page.goto('/auth/callback?method=recovery&error=access_denied&error_description=untrusted-provider-message');
   await expect(page).toHaveURL('/reset-password?invalid=1');
   await expect(page.getByRole('link', { name: 'Request a new reset link' })).toBeVisible();

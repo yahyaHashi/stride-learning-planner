@@ -21,7 +21,7 @@ test('community discovery stays spacious and keeps filtering and creation reacha
   await expect(page.locator('.community-circle-card')).toHaveCount(1);
   await expect(page.locator('.community-circle-card')).toContainText('Somali Business Study Group');
   await page.getByLabel('Search study groups or topics').fill('no such circle');
-  await expect(page.getByRole('heading',{name:'No circles found.',exact:true})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'No groups found.',exact:true})).toBeVisible();
   await page.getByLabel('Search study groups or topics').fill('');
   await page.getByRole('tab',{name:'My groups',exact:true}).click();
   await expect(page.getByRole('heading',{name:'You haven’t joined a study group yet.',exact:true})).toBeVisible();

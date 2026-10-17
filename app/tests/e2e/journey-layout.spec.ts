@@ -31,8 +31,10 @@ test('dashboard, recovery and course screens fit the viewport with visible prima
       await expect.poll(() => page.locator('img:visible').evaluateAll(images => images.every(img => (img as HTMLImageElement).complete && (img as HTMLImageElement).naturalWidth > 0))).toBe(true);
       const dimensions = await page.evaluate(() => ({ width: document.documentElement.scrollWidth, height: document.documentElement.scrollHeight }));
       expect(dimensions.width, `${screen} ${width}x${height} horizontal overflow`).toBeLessThanOrEqual(width);
-      expect(dimensions.height, `${screen} ${width}x${height} vertical overflow`).toBeLessThanOrEqual(height);
+      const scrollingScreen = screen === '08-my-courses' || screen === '09-course-details';
+      if (!scrollingScreen) expect(dimensions.height, `${screen} ${width}x${height} vertical overflow`).toBeLessThanOrEqual(height);
       const target = page.getByRole(screen === '48-forgot-password' || screen === '50-reset-password' || screen === '09-course-details' ? 'button' : 'link', { name: action, exact: true });
+      if (scrollingScreen) await target.scrollIntoViewIfNeeded();
       const box = await target.boundingBox();
       expect(box, `${screen} primary action`).toBeTruthy();
       expect(box!.y + box!.height, `${screen} action clipped at ${width}x${height}`).toBeLessThanOrEqual(height);

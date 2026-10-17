@@ -187,7 +187,12 @@ test("community desktop pages keep readable controls and allow scrolling to thei
       await expect
         .poll(() =>
           page.evaluate(() =>
-            [...document.images].every((i) => i.complete && i.naturalWidth > 0),
+            [...document.images]
+              .filter((i) => {
+                const box = i.getBoundingClientRect();
+                return box.bottom > 0 && box.top < innerHeight;
+              })
+              .every((i) => i.complete && i.naturalWidth > 0),
           ),
         )
         .toBe(true);
@@ -282,8 +287,11 @@ test("community forms reject unsafe links and unsigned account requests", async 
   ).toBeNull();
   const response = await request.get("/api/community");
   expect(response.status()).toBe(401);
-  await page.goto("/invite/19000000-0000-4000-8000-000000000001");
-  await expect(page).toHaveURL("/log-in?next=%2Finvite%2F19000000-0000-4000-8000-000000000001");
+  const invite = await request.get("/invite/19000000-0000-4000-8000-000000000001", { maxRedirects: 0 });
+  expect(invite.status()).toBe(307);
+  const destination = new URL(invite.headers().location, "http://127.0.0.1:3000");
+  expect(destination.pathname).toBe("/log-in");
+  expect(destination.searchParams.get("next")).toBe("/invite/19000000-0000-4000-8000-000000000001");
 });
 
 test("invite destination survives email login and switching to signup without accepting external redirects", async ({

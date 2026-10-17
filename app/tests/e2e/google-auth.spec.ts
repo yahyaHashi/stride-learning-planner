@@ -75,7 +75,8 @@ test('auth forms still fit one screen with Google and error messages', async ({ 
       await page.evaluate(() => document.fonts.ready);
       for (const state of ['normal', 'error']) {
         if (state === 'error') await page.getByRole('button', { name: 'Continue with Google' }).click();
-        expect(await page.evaluate(() => document.documentElement.scrollHeight <= innerHeight + 1 && document.documentElement.scrollWidth <= innerWidth), `${mode}, ${state}, ${width}×${height}`).toBe(true);
+        const size = await page.evaluate(() => ({ pageHeight: document.documentElement.scrollHeight, pageWidth: document.documentElement.scrollWidth, viewportHeight: innerHeight, viewportWidth: innerWidth }));
+        expect(size.pageHeight <= size.viewportHeight + 1 && size.pageWidth <= size.viewportWidth, `${mode}, ${state}, ${width}×${height}: ${JSON.stringify(size)}`).toBe(true);
         await expect(page.getByRole('button', { name: 'Continue with Google' })).toBeInViewport({ ratio: 1 });
         await expect(page.locator('form > .primary-button')).toBeInViewport({ ratio: 1 });
         await expect(page.locator('.auth-alternate a')).toBeInViewport({ ratio: 1 });

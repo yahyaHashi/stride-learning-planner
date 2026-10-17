@@ -44,7 +44,7 @@ test('cancel, lost files and unsafe note content give truthful safe states',asyn
 
 test('resource access and edits require the correct community and author',async({page})=>{
  await page.goto(root);await page.evaluate(({member})=>{const c=JSON.parse(localStorage.getItem('stride-community-v1')!);c.resources[0].user_id=member;localStorage.setItem('stride-community-v1',JSON.stringify(c));},{member});await page.goto(`${root}/${note}`);await expect(page.getByRole('link',{name:'Edit note',exact:true})).toHaveCount(0);await page.goto(`${root}/${note}/edit`);await expect(page.locator('main h1')).toHaveText('Resource unavailable.');
- await page.evaluate(()=>{const c=JSON.parse(localStorage.getItem('stride-community-v1')!);c.members=[];localStorage.setItem('stride-community-v1',JSON.stringify(c));});for(const suffix of ['', '/new',`/${note}`]){await page.goto(root+suffix);await expect(page.locator('main h1')).toHaveText('Resource unavailable.');}
+ await page.evaluate(()=>{const c=JSON.parse(localStorage.getItem('stride-community-v1')!);c.members=[];localStorage.setItem('stride-community-v1',JSON.stringify(c));});for(const suffix of ['', '/new',`/${note}`]){await page.goto(root+suffix);await expect(page.locator('main h1')).toHaveText('Study group unavailable.');}
 });
 
 test('all six resources states stay readable at four desktop sizes and long lists scroll',async({page})=>{

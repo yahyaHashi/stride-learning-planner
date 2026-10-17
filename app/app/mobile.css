@@ -379,6 +379,15 @@
   .split-main { justify-content: flex-start; }
 }
 
+@media (max-width: 900px) and (max-height: 700px) {
+  .split-auth .split-main { padding-top: calc(56px + env(safe-area-inset-top)); }
+  .split-main .auth-entry { margin-top: 12px; }
+  .split-main .auth-social { margin-bottom: 8px; }
+  .split-main .auth-divider { margin-top: 6px; }
+  .split-main .agreement { margin: 8px 0; }
+  .split-main .auth-alternate { padding-top: 8px; }
+}
+
 /* Compact the auth shell on short phones while preserving readable inputs. */
 @media (max-width: 900px) and (max-height: 640px) {
   .split-auth .split-main { padding-top: calc(64px + env(safe-area-inset-top)); padding-bottom: max(8px,env(safe-area-inset-bottom)); }

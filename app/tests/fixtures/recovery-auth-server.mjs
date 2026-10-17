@@ -20,6 +20,7 @@ const server = createServer(async (request, response) => {
   let values = {};
   try { values = body ? JSON.parse(body) : {}; } catch { return send({}, 400); }
   if (url.pathname === '/health') return send({ ok: true });
+  if (url.pathname === '/auth/v1/settings') return send({ external: { google: true, linkedin_oidc: true } });
   if (url.pathname === '/__mail') return send(mail.get(url.searchParams.get('email')) ?? {});
   if (url.pathname === '/auth/v1/recover') {
     if (values.email.startsWith('limited-')) return send({ code: 'over_email_send_rate_limit', msg: 'Too many requests' }, 429);
