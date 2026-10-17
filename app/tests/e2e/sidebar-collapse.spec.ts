@@ -211,6 +211,10 @@ test('sidebar geometry stays fixed across dashboard sections', async ({ page }, 
           .map(item => item.textContent?.trim());
       });
       expect(clipped, `${route} clipped sidebar content at ${width}px`).toEqual([]);
+      if (route === 'dashboard') {
+        const accountLabel = await sidebar.locator('.account-button .nav-label').evaluate(label => ({ visible: label.clientWidth, needed: label.scrollWidth }));
+        expect(accountLabel.visible, `Account label truncated at ${width}px`).toBeGreaterThanOrEqual(accountLabel.needed);
+      }
       if (route === 'dashboard' || route === 'courses') await page.screenshot({ path: `/tmp/stride-sidebar-${route}-${width}.png` });
     }
   }
